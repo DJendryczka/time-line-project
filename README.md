@@ -71,4 +71,5 @@ Wydarzenie w `data/events.json`:
 - [ ] Minimapa w prawdziwej skali
 - [x] Oś aż do dziś: królowie, niewola, Jezus, odstępstwo, współcześni Świadkowie Jehowy (dane z raportu 2025 — aktualizować co rok)
 - [ ] Sekcja „Czy Ewangelie są wiarygodne?”: Ewangelie jako starożytne biografie, Jezus u Tacyta i Józefa Flawiusza, znaleziska archeologiczne (inskrypcja Piłata, ossuarium Kajfasza, sadzawki Siloam i Betesda), „kryterium kłopotliwości”, uczciwie także argumenty sceptyków; 5 języków
+- [ ] „Spełnione proroctwo”: przy wydarzeniach z życia Jezusa przycisk pokazujący werset z Pism Hebrajsko-Aramejskich i rok jego zapisania (np. Mi 5:2, Dn 9:25, Iz 53, Ps 22:18, Ps 34:20, Za 11:12, 13, Za 12:10); 5 języków
 - [ ] Coroczna aktualizacja liczb z raportu rocznego Świadków Jehowy (ostatnie wydarzenie w `data/events.json`)
