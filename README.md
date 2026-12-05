@@ -72,4 +72,5 @@ Wydarzenie w `data/events.json`:
 - [x] Oś aż do dziś: królowie, niewola, Jezus, odstępstwo, współcześni Świadkowie Jehowy (dane z raportu 2025 — aktualizować co rok)
 - [ ] Sekcja „Czy Ewangelie są wiarygodne?”: Ewangelie jako starożytne biografie, Jezus u Tacyta i Józefa Flawiusza, znaleziska archeologiczne (inskrypcja Piłata, ossuarium Kajfasza, sadzawki Siloam i Betesda), „kryterium kłopotliwości”, uczciwie także argumenty sceptyków; 5 języków
 - [ ] „Spełnione proroctwo”: przy wydarzeniach z życia Jezusa przycisk pokazujący werset z Pism Hebrajsko-Aramejskich i rok jego zapisania (np. Mi 5:2, Dn 9:25, Iz 53, Ps 22:18, Ps 34:20, Za 11:12, 13, Za 12:10); 5 języków
+- [ ] Nitka proroctwa z Rdz 3:15 przez całą oś: Eden (obietnica „potomstwa”) → 33 n.e. (zranienie w piętę) → 1914 (Szatan zrzucony na ziemię) → przyszłość (1000 lat, zmiażdżenie głowy); powiązane wersety: Ps 110:1, Za 9:9, 10, Dn 7:13, 14, Łk 19:11, 12, Rz 16:20, Obj 12:7–12, 20:1–3, 10; 5 języków
 - [ ] Coroczna aktualizacja liczb z raportu rocznego Świadków Jehowy (ostatnie wydarzenie w `data/events.json`)
