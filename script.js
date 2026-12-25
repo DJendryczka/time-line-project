@@ -62,6 +62,7 @@ function formatYear(year, qualifier = null) {
 // Data wydarzenia: pojedynczy rok, rok z kwalifikatorem albo zakres lat
 function formatEventDate(event) {
   if (event.yearRange) return formatRange(...event.yearRange);
+  if (!isDated(event.year) && event.dateLabel) return tr(event.dateLabel); // np. „W przyszłości”
   return formatYear(event.year, event.qualifier ?? (event.approx ? "approx" : null));
 }
 
@@ -305,7 +306,7 @@ function renderEra(era) {
   const title = el("h2", "era__title", tr(era.title));
   title.id = `${era.id}-title`;
 
-  header.append(el("p", "era__range", formatRange(era.start, era.end)));
+  header.append(el("p", "era__range", era.rangeLabel ? tr(era.rangeLabel) : formatRange(era.start, era.end)));
   const eraAdam = isDated(era.start) && isDated(era.end) ? formatAdamYears({ yearRange: [era.start, era.end] }) : "";
   if (eraAdam) header.append(el("p", "era__am", eraAdam));
   header.append(title);

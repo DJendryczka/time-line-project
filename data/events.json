@@ -2560,11 +2560,11 @@
             "id": "gen315",
             "step": 6,
             "note": {
-              "pl": "Jezus jako Król zrzuca Szatana z nieba na ziemię; wąż wie, że zostało mu niewiele czasu. Ostatni krok — zmiażdżenie głowy — jest jeszcze przed nami.",
-              "en": "As King, Jesus hurls Satan from heaven to the earth; the serpent knows he has a short time. The final step — crushing the head — is still ahead.",
-              "sv": "Som kung slungar Jesus ner Satan från himlen till jorden; ormen vet att han har kort tid kvar. Det sista steget – att huvudet krossas – ligger ännu framför oss.",
-              "de": "Als König schleudert Jesus Satan vom Himmel auf die Erde; die Schlange weiß, dass ihr nur noch wenig Zeit bleibt. Der letzte Schritt – das Zermalmen des Kopfes – steht noch bevor.",
-              "es": "Como Rey, Jesús arroja a Satanás del cielo a la tierra; la serpiente sabe que le queda poco tiempo. El último paso, el aplastamiento de la cabeza, aún está por llegar."
+              "pl": "Jezus jako Król zrzuca Szatana z nieba na ziemię; wąż wie, że zostało mu niewiele czasu. Ostatnie kroki — uwięzienie i zmiażdżenie głowy — są jeszcze przed nami.",
+              "en": "As King, Jesus hurls Satan from heaven to the earth; the serpent knows he has a short time. The final steps — abyssing and crushing the head — are still ahead.",
+              "sv": "Som kung slungar Jesus ner Satan från himlen till jorden; ormen vet att han har kort tid kvar. De sista stegen – avgrunden och att huvudet krossas – ligger ännu framför oss.",
+              "de": "Als König schleudert Jesus Satan vom Himmel auf die Erde; die Schlange weiß, dass ihr nur noch wenig Zeit bleibt. Die letzten Schritte – der Abgrund und das Zermalmen des Kopfes – stehen noch bevor.",
+              "es": "Como Rey, Jesús arroja a Satanás del cielo a la tierra; la serpiente sabe que le queda poco tiempo. Los últimos pasos, el abismo y el aplastamiento de la cabeza, aún están por llegar."
             },
             "refs": [
               "rev 12:9, 12",
@@ -2875,6 +2875,325 @@
             "sv": "Rapporten för tjänsteåret 2025: 9 205 326 Jehovas vittnen i 241 länder, 119 652 församlingar och 20 635 015 vid åminnelsen av Kristi död.",
             "de": "Bericht für das Dienstjahr 2025: 9 205 326 Zeugen Jehovas in 241 Ländern, 119 652 Versammlungen und 20 635 015 Anwesende beim Gedächtnismahl.",
             "es": "Informe del año de servicio 2025: 9.205.326 testigos de Jehová en 241 países, 119.652 congregaciones y 20.635.015 asistentes a la Conmemoración de la muerte de Cristo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "przyszlosc",
+      "start": null,
+      "end": null,
+      "color": "#0e2624",
+      "accent": "#a6eec4",
+      "backdrop": "images/creation/eden.jpg",
+      "rangeLabel": {
+        "pl": "W przyszłości",
+        "en": "In the future",
+        "sv": "I framtiden",
+        "de": "In der Zukunft",
+        "es": "En el futuro"
+      },
+      "title": {
+        "pl": "Przyszłość",
+        "en": "The future",
+        "sv": "Framtiden",
+        "de": "Die Zukunft",
+        "es": "El futuro"
+      },
+      "subtitle": {
+        "pl": "Według Objawienia i innych proroctw",
+        "en": "According to Revelation and other prophecies",
+        "sv": "Enligt Uppenbarelseboken och andra profetior",
+        "de": "Nach der Offenbarung und anderen Prophezeiungen",
+        "es": "Según Apocalipsis y otras profecías"
+      },
+      "summary": {
+        "pl": "Biblia zapowiada, że Bóg usunie zło, a ziemia znów stanie się rajem — takim, jaki był w Edenie. Dat tych wydarzeń nikt nie zna, ale ich kolejność jest opisana.",
+        "en": "The Bible foretells that God will remove wickedness and that the earth will again become a paradise — as it was in Eden. No one knows the dates of these events, but their order is described.",
+        "sv": "Bibeln förutsäger att Gud ska ta bort ondskan och att jorden åter ska bli ett paradis – som i Eden. Ingen känner datumen för dessa händelser, men deras ordning beskrivs.",
+        "de": "Die Bibel sagt voraus, dass Gott die Bosheit beseitigen und die Erde wieder zu einem Paradies machen wird – wie in Eden. Niemand kennt die Daten dieser Ereignisse, aber ihre Reihenfolge wird beschrieben.",
+        "es": "La Biblia predice que Dios eliminará la maldad y que la tierra volverá a ser un paraíso, como en Edén. Nadie conoce las fechas de estos acontecimientos, pero su orden está descrito."
+      },
+      "events": [
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "mat 24:21, 22",
+            "rev 17:16, 17"
+          ],
+          "title": {
+            "pl": "Początek wielkiego ucisku",
+            "en": "The great tribulation begins",
+            "sv": "Den stora vedermödan börjar",
+            "de": "Die große Drangsal beginnt",
+            "es": "Comienza la gran tribulación"
+          },
+          "description": {
+            "pl": "Ucisk, jakiego nie było od początku świata, zaczyna się od zniszczenia fałszywej religii — „Babilonu Wielkiego”.",
+            "en": "A tribulation such as has not occurred since the world’s beginning starts with the destruction of false religion — “Babylon the Great.”",
+            "sv": "En vedermöda som inte har förekommit sedan världens början inleds med att den falska religionen – ”det stora Babylon” – förstörs.",
+            "de": "Eine Drangsal, wie es sie seit Anfang der Welt nicht gegeben hat, beginnt mit der Vernichtung der falschen Religion – „Babylon der Großen“.",
+            "es": "Una tribulación como no ha ocurrido desde el principio del mundo comienza con la destrucción de la religión falsa, «Babilonia la Grande»."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "rev 16:14, 16",
+            "rev 19:11-16",
+            "dan 2:44"
+          ],
+          "title": {
+            "pl": "Armagedon",
+            "en": "Armageddon",
+            "sv": "Harmageddon",
+            "de": "Harmagedon",
+            "es": "Armagedón"
+          },
+          "description": {
+            "pl": "Wojna wielkiego dnia Boga Wszechmocnego. Jezus jako Król usuwa niegodziwość i wszystkie ludzkie rządy. „Wielki tłum” wierzących przeżywa i wchodzi do nowego świata.",
+            "en": "The war of the great day of God the Almighty. As King, Jesus removes wickedness and all human governments. A “great crowd” of faithful people survives and enters the new world.",
+            "sv": "Kriget på Guds, den Allsmäktiges, stora dag. Som kung avlägsnar Jesus ondskan och alla mänskliga regeringar. En ”stor skara” trogna överlever och går in i den nya världen.",
+            "de": "Der Krieg des großen Tages Gottes, des Allmächtigen. Als König beseitigt Jesus die Bosheit und alle menschlichen Regierungen. Eine „große Volksmenge“ Treuer überlebt und kommt in die neue Welt.",
+            "es": "La guerra del gran día de Dios Todopoderoso. Como Rey, Jesús elimina la maldad y todos los gobiernos humanos. Una «gran muchedumbre» de personas fieles sobrevive y entra en el nuevo mundo."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "rev 20:1-3"
+          ],
+          "title": {
+            "pl": "Szatan uwięziony w otchłani",
+            "en": "Satan abyssed",
+            "sv": "Satan kastas i avgrunden",
+            "de": "Satan wird in den Abgrund geworfen",
+            "es": "Satanás es arrojado al abismo"
+          },
+          "description": {
+            "pl": "Anioł z kluczem do otchłani wiąże Szatana na 1000 lat, żeby nie zwodził już narodów.",
+            "en": "An angel with the key of the abyss binds Satan for 1,000 years so that he can no longer mislead the nations.",
+            "sv": "En ängel med nyckeln till avgrunden binder Satan i 1 000 år, så att han inte längre kan vilseleda nationerna.",
+            "de": "Ein Engel mit dem Schlüssel des Abgrunds bindet Satan für 1 000 Jahre, damit er die Nationen nicht mehr irreführen kann.",
+            "es": "Un ángel con la llave del abismo ata a Satanás por 1.000 años para que ya no engañe a las naciones."
+          },
+          "thread": {
+            "id": "gen315",
+            "step": 7,
+            "note": {
+              "pl": "Wąż zostaje unieruchomiony: przez 1000 lat nie może działać. Zostaje ostatni krok.",
+              "en": "The serpent is immobilized: for 1,000 years he cannot act. One step remains.",
+              "sv": "Ormen görs orörlig: i 1 000 år kan han inte verka. Ett steg återstår.",
+              "de": "Die Schlange wird unschädlich gemacht: 1 000 Jahre lang kann sie nicht wirken. Ein Schritt bleibt.",
+              "es": "La serpiente queda inmovilizada: durante 1.000 años no puede actuar. Queda un paso."
+            },
+            "refs": [
+              "rev 20:1-3"
+            ]
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "rev 20:4-6",
+            "rev 5:9, 10"
+          ],
+          "title": {
+            "pl": "Tysiącletnie panowanie Chrystusa",
+            "en": "Christ’s Thousand Year Reign",
+            "sv": "Kristi tusenårsregering",
+            "de": "Die Tausendjahrherrschaft Christi",
+            "es": "El Reinado de Mil Años de Cristo"
+          },
+          "description": {
+            "pl": "Jezus wraz z 144 000 współwładców panuje z nieba nad ziemią przez 1000 lat i stopniowo doprowadza ludzi do doskonałości.",
+            "en": "Jesus and his 144,000 co-rulers rule over the earth from heaven for 1,000 years, gradually bringing mankind to perfection.",
+            "sv": "Jesus och hans 144 000 medregenter härskar från himlen över jorden i 1 000 år och för gradvis människorna till fullkomlighet.",
+            "de": "Jesus und seine 144 000 Mitregenten herrschen 1 000 Jahre lang vom Himmel aus über die Erde und führen die Menschen schrittweise zur Vollkommenheit.",
+            "es": "Jesús y sus 144.000 corregentes gobiernan la tierra desde el cielo durante 1.000 años y llevan poco a poco a la humanidad a la perfección."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "act 24:15",
+            "joh 5:28, 29"
+          ],
+          "title": {
+            "pl": "Zmartwychwstanie",
+            "en": "The resurrection",
+            "sv": "Uppståndelsen",
+            "de": "Die Auferstehung",
+            "es": "La resurrección"
+          },
+          "description": {
+            "pl": "Miliony zmarłych — „prawych i nieprawych” — wracają do życia na ziemi. Bliscy znów się spotykają.",
+            "en": "Millions of the dead, “both the righteous and the unrighteous,” come back to life on earth. Loved ones are reunited.",
+            "sv": "Miljoner döda – ”både rättfärdiga och orättfärdiga” – kommer tillbaka till livet på jorden. Nära och kära återförenas.",
+            "de": "Millionen Tote – „sowohl Gerechte als auch Ungerechte“ – kehren auf der Erde ins Leben zurück. Angehörige sehen sich wieder.",
+            "es": "Millones de muertos, «tanto justos como injustos», vuelven a la vida en la tierra. Los seres queridos se reencuentran."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "isa 65:21-25",
+            "isa 35:5, 6",
+            "rev 21:3, 4"
+          ],
+          "title": {
+            "pl": "Ziemia znów rajem",
+            "en": "The earth a paradise again",
+            "sv": "Jorden blir ett paradis igen",
+            "de": "Die Erde wird wieder ein Paradies",
+            "es": "La tierra vuelve a ser un paraíso"
+          },
+          "description": {
+            "pl": "Ludzie budują domy i sadzą winnice, zwierzęta żyją w pokoju, a chorzy odzyskują zdrowie. Bóg ociera wszelką łzę — nie ma już śmierci, żałoby ani bólu. Spełnia się pierwotny zamysł z Edenu.",
+            "en": "People build houses and plant vineyards, animals live in peace, and the sick are healed. God wipes out every tear — there is no more death, mourning, or pain. The original purpose for Eden is fulfilled.",
+            "sv": "Människor bygger hus och planterar vingårdar, djuren lever i fred och de sjuka blir friska. Gud torkar bort varje tår – det finns ingen död, sorg eller smärta längre. Den ursprungliga avsikten med Eden uppfylls.",
+            "de": "Menschen bauen Häuser und pflanzen Weingärten, Tiere leben in Frieden, Kranke werden geheilt. Gott wischt jede Träne ab – es gibt keinen Tod, keine Trauer und keinen Schmerz mehr. Der ursprüngliche Vorsatz für Eden erfüllt sich.",
+            "es": "La gente construye casas y planta viñas, los animales viven en paz y los enfermos se curan. Dios limpia toda lágrima: ya no hay muerte, ni duelo, ni dolor. Se cumple el propósito original de Edén."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "rev 20:7-9"
+          ],
+          "title": {
+            "pl": "Ostateczna próba",
+            "en": "The final test",
+            "sv": "Det slutliga provet",
+            "de": "Die Schlussprüfung",
+            "es": "La prueba final"
+          },
+          "description": {
+            "pl": "Po 1000 latach Szatan zostaje na krótko uwolniony. Doskonali już ludzie mają okazję pokazać, komu są lojalni.",
+            "en": "After the 1,000 years, Satan is released for a short time. Now-perfect humans have the opportunity to show where their loyalty lies.",
+            "sv": "Efter de 1 000 åren släpps Satan lös en kort tid. Människorna, som nu är fullkomliga, får visa var deras lojalitet ligger.",
+            "de": "Nach den 1 000 Jahren wird Satan für kurze Zeit losgelassen. Die nun vollkommenen Menschen können zeigen, wem sie loyal sind.",
+            "es": "Después de los 1.000 años, Satanás es liberado por poco tiempo. Los seres humanos, ya perfectos, tienen la oportunidad de demostrar a quién son leales."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "rev 20:10",
+            "rom 16:20"
+          ],
+          "title": {
+            "pl": "Szatan w jeziorze ognia",
+            "en": "Satan in the lake of fire",
+            "sv": "Satan i eldsjön",
+            "de": "Satan im Feuersee",
+            "es": "Satanás en el lago de fuego"
+          },
+          "description": {
+            "pl": "Szatan, demony i ci, którzy poszli za nimi, zostają unicestwieni na zawsze. Jezioro ognia oznacza wieczne zniszczenie — „drugą śmierć”.",
+            "en": "Satan, the demons, and those who follow them are destroyed forever. The lake of fire means everlasting destruction — the “second death.”",
+            "sv": "Satan, demonerna och de som följer dem förintas för alltid. Eldsjön betyder evig tillintetgörelse – ”den andra döden”.",
+            "de": "Satan, die Dämonen und alle, die ihnen folgen, werden für immer vernichtet. Der Feuersee bedeutet ewige Vernichtung – den „zweiten Tod“.",
+            "es": "Satanás, los demonios y quienes los siguen son destruidos para siempre. El lago de fuego significa destrucción eterna, la «muerte segunda»."
+          },
+          "thread": {
+            "id": "gen315",
+            "step": 8,
+            "note": {
+              "pl": "Zmiażdżenie głowy węża. Obietnica z Edenu spełnia się w całości.",
+              "en": "The crushing of the serpent’s head. The promise made in Eden is completely fulfilled.",
+              "sv": "Ormens huvud krossas. Löftet från Eden uppfylls helt.",
+              "de": "Der Kopf der Schlange wird zermalmt. Die Verheißung aus Eden erfüllt sich vollständig.",
+              "es": "La cabeza de la serpiente es aplastada. La promesa de Edén se cumple por completo."
+            },
+            "refs": [
+              "gen 3:15",
+              "rom 16:20",
+              "rev 20:10"
+            ]
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "1co 15:24-28"
+          ],
+          "title": {
+            "pl": "Jezus przekazuje Królestwo Jehowie",
+            "en": "Jesus hands the Kingdom back to Jehovah",
+            "sv": "Jesus lämnar över kungariket till Jehova",
+            "de": "Jesus übergibt das Königreich Jehova",
+            "es": "Jesús entrega el Reino a Jehová"
+          },
+          "description": {
+            "pl": "Gdy zadanie jest wykonane i ostatni wróg, śmierć, zostaje pokonany, Jezus oddaje władzę swojemu Ojcu, „żeby Bóg był wszystkim dla wszystkich”. Ludzie znów są w pełni dziećmi Boga — jak Adam i Ewa na początku.",
+            "en": "When the work is done and the last enemy, death, is brought to nothing, Jesus hands the kingship back to his Father, “that God may be all things to everyone.” Humans are again fully God’s children — as Adam and Eve were in the beginning.",
+            "sv": "När uppgiften är fullgjord och den sista fienden, döden, har tillintetgjorts lämnar Jesus kungamakten tillbaka till sin Far, ”för att Gud ska vara allt för alla”. Människorna är åter helt och hållet Guds barn – som Adam och Eva i början.",
+            "de": "Wenn die Aufgabe erfüllt und der letzte Feind, der Tod, beseitigt ist, gibt Jesus die Herrschaft an seinen Vater zurück, „damit Gott allen alles sei“. Die Menschen sind wieder ganz Gottes Kinder – wie Adam und Eva am Anfang.",
+            "es": "Cuando la labor se ha terminado y el último enemigo, la muerte, ha sido eliminado, Jesús devuelve el reinado a su Padre, «para que Dios sea todas las cosas para todos». Los seres humanos vuelven a ser plenamente hijos de Dios, como Adán y Eva al principio."
           }
         }
       ]
