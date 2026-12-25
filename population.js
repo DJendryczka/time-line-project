@@ -232,6 +232,13 @@
     // Miliony i więcej skrótem („1,2 mln”), mniejsze liczby w całości („594 190”)
     const formatCount = (n) => (n >= 1e6 ? fmtCompact.format(n) : fmt.format(Math.round(n)));
 
+    // Odmiana rzeczowników zależnie od liczby: 1 osoba / 2 osoby / 5 osób…
+    const plural = new Intl.PluralRules(lang);
+    const noun = (key, n) => {
+      const forms = (i18n.popNouns?.[lang] ?? i18n.popNouns?.pl)?.[key] ?? {};
+      return forms[plural.select(Math.round(n))] ?? forms.other ?? "";
+    };
+
     const root = el("div", "pop");
 
     /* --- Suwaki --- */
@@ -262,7 +269,7 @@
     const yearLine = el("p", "pop__year");
     const stats = el("p", "pop__stats");
     const sexes = el("p", "pop__sexes");
-    readout.append(yearLine, stats, sexes);
+    readout.append(el("p", "pop__label", ui("popEstimate")), yearLine, stats, sexes);
 
     /* --- Wykres (skala logarytmiczna) --- */
     const chart = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "pop__chart", role: "img" });
@@ -272,7 +279,12 @@
     const gMarkers = svg("g", { class: "pop__markers" });
     const cursor = svg("line", { class: "pop__cursor", y1: PAD.t, y2: H - PAD.b });
     const dot = svg("circle", { class: "pop__dot", r: 4.5 });
-    chart.append(gGrid, area, line, gMarkers, cursor, dot);
+    const guide = svg("line", { class: "pop__guide" });
+    const tip = svg("g", { class: "pop__tip" });
+    const tipBox = svg("rect", { height: 20, rx: 6 });
+    const tipText = svg("text", { "text-anchor": "middle" });
+    tip.append(tipBox, tipText);
+    chart.append(gGrid, area, line, gMarkers, guide, cursor, dot, tip);
 
     const x = (t) => PAD.l + (t / span) * (W - PAD.l - PAD.r);
     const tFromX = (px) => clamp((px - PAD.l) / (W - PAD.l - PAD.r)) * span;
@@ -296,7 +308,9 @@
     const note = el("p", "pop__family-note", ui("popRules"));
     family.append(slotsTitle, slotList, sethTitle, sethList, genTitle, genTable, cainLine, noah, note);
 
-    root.append(controls, readout, chart, hint, family);
+    const main = el("div", "pop__main");
+    main.append(controls, readout, chart, hint);
+    root.append(main, family);
 
     /* --- Rysowanie --- */
 
@@ -458,14 +472,32 @@
       dot.setAttribute("cy", y(people));
 
       yearLine.textContent = `${formatYear(startYear + selected)} · ${ui("popAfter").replace("{n}", formatDuration(selected))}`;
+      const families = sim.families[selected];
       stats.replaceChildren(
-        el("strong", null, `~${formatCount(people)}`), ` ${ui("popPeople")}  ·  `,
-        el("strong", null, `~${formatCount(sim.families[selected])}`), ` ${ui("popFamilies")}`
+        el("strong", null, `~${formatCount(people)}`), ` ${noun("people", people)}  ·  `,
+        el("strong", null, `~${formatCount(families)}`), ` ${noun("families", families)}`
       );
       sexes.replaceChildren(
-        el("span", "pop__sex pop__sex--men", `♂ ~${formatCount(men)} ${ui("popMen")}`),
-        el("span", "pop__sex pop__sex--women", `♀ ~${formatCount(women)} ${ui("popWomen")}`)
+        el("span", "pop__sex pop__sex--men", `♂ ~${formatCount(men)} ${noun("men", men)}`),
+        el("span", "pop__sex pop__sex--women", `♀ ~${formatCount(women)} ${noun("women", women)}`)
       );
+
+      // Dymek z liczbą ludzi przy kropce i linia do osi (łatwiej odczytać poziom na skali)
+      const dx = x(selected), dy = y(people);
+      guide.setAttribute("x1", PAD.l);
+      guide.setAttribute("x2", dx);
+      guide.setAttribute("y1", dy);
+      guide.setAttribute("y2", dy);
+      tipText.textContent = `~${formatCount(people)}`;
+      const tw = tipText.textContent.length * 7.2 + 14;
+      const left = dx + tw + 12 > W - PAD.r;
+      const tx = left ? dx - tw - 8 : dx + 8;
+      const ty = Math.max(PAD.t, dy - 26);
+      tipBox.setAttribute("x", tx);
+      tipBox.setAttribute("y", ty);
+      tipBox.setAttribute("width", tw);
+      tipText.setAttribute("x", tx + tw / 2);
+      tipText.setAttribute("y", ty + 14);
       chart.setAttribute("aria-label", `${yearLine.textContent}: ${stats.textContent}, ${sexes.textContent}`);
 
       updateSlots(selected);

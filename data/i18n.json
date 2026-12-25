@@ -349,6 +349,13 @@
       "sv": "över",
       "de": "über",
       "es": "más de"
+    },
+    "popEstimate": {
+      "pl": "Szacowana liczba ludzi",
+      "en": "Estimated population",
+      "sv": "Uppskattat antal människor",
+      "de": "Geschätzte Zahl der Menschen",
+      "es": "Población estimada"
     }
   },
   "years": {
@@ -836,6 +843,106 @@
       "ofSeth": "Set",
       "ofHenoch": "Enoc",
       "ofSon": "el {o} hijo de {p}"
+    }
+  },
+  "popNouns": {
+    "pl": {
+      "people": {
+        "one": "osoba",
+        "few": "osoby",
+        "many": "osób",
+        "other": "osoby"
+      },
+      "families": {
+        "one": "rodzina",
+        "few": "rodziny",
+        "many": "rodzin",
+        "other": "rodziny"
+      },
+      "men": {
+        "one": "mężczyzna",
+        "few": "mężczyzn",
+        "many": "mężczyzn",
+        "other": "mężczyzny"
+      },
+      "women": {
+        "one": "kobieta",
+        "few": "kobiety",
+        "many": "kobiet",
+        "other": "kobiety"
+      }
+    },
+    "en": {
+      "people": {
+        "one": "person",
+        "other": "people"
+      },
+      "families": {
+        "one": "family",
+        "other": "families"
+      },
+      "men": {
+        "one": "man",
+        "other": "men"
+      },
+      "women": {
+        "one": "woman",
+        "other": "women"
+      }
+    },
+    "sv": {
+      "people": {
+        "one": "människa",
+        "other": "människor"
+      },
+      "families": {
+        "one": "familj",
+        "other": "familjer"
+      },
+      "men": {
+        "one": "man",
+        "other": "män"
+      },
+      "women": {
+        "one": "kvinna",
+        "other": "kvinnor"
+      }
+    },
+    "de": {
+      "people": {
+        "one": "Mensch",
+        "other": "Menschen"
+      },
+      "families": {
+        "one": "Familie",
+        "other": "Familien"
+      },
+      "men": {
+        "one": "Mann",
+        "other": "Männer"
+      },
+      "women": {
+        "one": "Frau",
+        "other": "Frauen"
+      }
+    },
+    "es": {
+      "people": {
+        "one": "persona",
+        "other": "personas"
+      },
+      "families": {
+        "one": "familia",
+        "other": "familias"
+      },
+      "men": {
+        "one": "hombre",
+        "other": "hombres"
+      },
+      "women": {
+        "one": "mujer",
+        "other": "mujeres"
+      }
     }
   }
 }
