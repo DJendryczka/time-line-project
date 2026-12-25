@@ -1923,7 +1923,50 @@
             "sv": "Jesus föds i Betlehem, så som Mika förutsade. Hans liv överförs från himlen till Marias livmoder.",
             "de": "Jesus wird in Bethlehem geboren, wie Micha vorhersagte. Sein Leben wird vom Himmel in Marias Mutterleib übertragen.",
             "es": "Jesús nace en Belén, como predijo Miqueas. Su vida se transfiere del cielo al vientre de María."
-          }
+          },
+          "prophecies": [
+            {
+              "ref": "mic 5:2",
+              "written": {
+                "year": -717,
+                "qualifier": "before"
+              },
+              "text": {
+                "pl": "Mesjasz urodzi się w Betlejem w Judzie.",
+                "en": "The Messiah will be born in Bethlehem of Judah.",
+                "sv": "Messias ska födas i Betlehem i Juda.",
+                "de": "Der Messias wird in Bethlehem in Juda geboren.",
+                "es": "El Mesías nacerá en Belén de Judá."
+              }
+            },
+            {
+              "ref": "gen 49:10",
+              "written": {
+                "year": -1513
+              },
+              "text": {
+                "pl": "Władca przyjdzie z plemienia Judy.",
+                "en": "The ruler will come from the tribe of Judah.",
+                "sv": "Härskaren ska komma från Juda stam.",
+                "de": "Der Herrscher wird aus dem Stamm Juda kommen.",
+                "es": "El gobernante vendrá de la tribu de Judá."
+              }
+            },
+            {
+              "ref": "2sa 7:12, 13",
+              "written": {
+                "year": -1040,
+                "qualifier": "approx"
+              },
+              "text": {
+                "pl": "Będzie potomkiem Dawida, a jego tron będzie trwał na zawsze.",
+                "en": "He will be a descendant of David, and his throne will last forever.",
+                "sv": "Han ska vara en ättling till David, och hans tron ska bestå för alltid.",
+                "de": "Er wird ein Nachkomme Davids sein, und sein Thron wird für immer bestehen.",
+                "es": "Será descendiente de David, y su trono durará para siempre."
+              }
+            }
+          ]
         },
         {
           "year": 29,
@@ -1958,7 +2001,37 @@
             "refs": [
               "gal 3:16"
             ]
-          }
+          },
+          "prophecies": [
+            {
+              "ref": "dan 9:25",
+              "written": {
+                "year": -536,
+                "qualifier": "approx"
+              },
+              "text": {
+                "pl": "Od rozkazu odbudowy Jerozolimy (455 p.n.e.) do Mesjasza minie 69 „tygodni lat”, czyli 483 lata — do 29 n.e.",
+                "en": "From the order to rebuild Jerusalem (455 B.C.E.) to the Messiah, 69 “weeks of years” will pass — 483 years, to 29 C.E.",
+                "sv": "Från påbudet att bygga upp Jerusalem (455 f.v.t.) till Messias ska det gå 69 ”årsveckor” – 483 år, till år 29 v.t.",
+                "de": "Vom Befehl zum Wiederaufbau Jerusalems (455 v. u. Z.) bis zum Messias vergehen 69 „Jahrwochen“ – 483 Jahre, bis 29 u. Z.",
+                "es": "Desde la orden de reconstruir Jerusalén (455 a. E.C.) hasta el Mesías pasarán 69 «semanas de años»: 483 años, hasta el 29 E.C."
+              }
+            },
+            {
+              "ref": "isa 61:1",
+              "written": {
+                "year": -732,
+                "qualifier": "after"
+              },
+              "text": {
+                "pl": "Zostanie namaszczony duchem Jehowy, by głosić dobrą nowinę — Jezus odczytał ten werset w synagodze w Nazarecie.",
+                "en": "He will be anointed with Jehovah’s spirit to declare good news — Jesus read this very verse in the synagogue in Nazareth.",
+                "sv": "Han ska smörjas med Jehovas ande för att förkunna goda nyheter – Jesus läste just denna vers i synagogan i Nasaret.",
+                "de": "Er wird mit Jehovas Geist gesalbt, um gute Botschaft zu verkünden – Jesus las genau diesen Vers in der Synagoge in Nazareth vor.",
+                "es": "Será ungido con el espíritu de Jehová para anunciar buenas noticias; Jesús leyó este mismo versículo en la sinagoga de Nazaret."
+              }
+            }
+          ]
         },
         {
           "year": 33,
@@ -1994,7 +2067,93 @@
               "gen 3:15",
               "act 2:24"
             ]
-          }
+          },
+          "prophecies": [
+            {
+              "ref": "isa 53:5, 7, 9, 12",
+              "written": {
+                "year": -732,
+                "qualifier": "after"
+              },
+              "text": {
+                "pl": "Niewinny sługa zostanie zraniony za przewinienia innych, milczy jak owca prowadzona na rzeź, zostanie pochowany z bogatym i poniesie grzech wielu.",
+                "en": "The innocent servant will be pierced for others’ transgressions, stay silent like a sheep led to the slaughter, be buried with the rich, and carry the sin of many.",
+                "sv": "Den oskyldige tjänaren ska genomborras för andras överträdelser, tiga som ett får som förs till slakt, begravas hos den rike och bära mångas synd.",
+                "de": "Der unschuldige Knecht wird für die Vergehen anderer durchbohrt, schweigt wie ein Schaf, das zur Schlachtung geführt wird, wird bei dem Reichen begraben und trägt die Sünde vieler.",
+                "es": "El siervo inocente será traspasado por las transgresiones de otros, callará como oveja llevada al matadero, será enterrado con el rico y cargará con el pecado de muchos."
+              }
+            },
+            {
+              "ref": "psa 22:18",
+              "written": {
+                "year": -1037,
+                "qualifier": "before"
+              },
+              "text": {
+                "pl": "O jego szaty będą rzucać losy.",
+                "en": "They will cast lots for his clothing.",
+                "sv": "Man ska kasta lott om hans kläder.",
+                "de": "Um sein Gewand wird man das Los werfen.",
+                "es": "Echarán suertes sobre su ropa."
+              }
+            },
+            {
+              "ref": "psa 34:20",
+              "written": {
+                "year": -1037,
+                "qualifier": "before"
+              },
+              "text": {
+                "pl": "Żadna z jego kości nie zostanie złamana.",
+                "en": "Not one of his bones will be broken.",
+                "sv": "Inte ett av hans ben ska brytas.",
+                "de": "Keiner seiner Knochen wird gebrochen.",
+                "es": "No le romperán ni uno de sus huesos."
+              }
+            },
+            {
+              "ref": "zec 11:12, 13",
+              "written": {
+                "year": -518,
+                "qualifier": "approx"
+              },
+              "text": {
+                "pl": "Zostanie wyceniony na 30 srebrników, które potem trafią do garncarza.",
+                "en": "He will be valued at 30 pieces of silver, later thrown to the potter.",
+                "sv": "Han ska värderas till 30 silverpengar, som sedan kastas till krukmakaren.",
+                "de": "Er wird auf 30 Silberstücke geschätzt, die später dem Töpfer hingeworfen werden.",
+                "es": "Será valorado en 30 piezas de plata, que luego se arrojarán al alfarero."
+              }
+            },
+            {
+              "ref": "zec 12:10",
+              "written": {
+                "year": -518,
+                "qualifier": "approx"
+              },
+              "text": {
+                "pl": "Spojrzą na tego, którego przebili.",
+                "en": "They will look to the one whom they pierced.",
+                "sv": "De ska se på den som de har genomborrat.",
+                "de": "Sie werden auf den blicken, den sie durchbohrt haben.",
+                "es": "Mirarán al que traspasaron."
+              }
+            },
+            {
+              "ref": "psa 16:10",
+              "written": {
+                "year": -1037,
+                "qualifier": "before"
+              },
+              "text": {
+                "pl": "Bóg nie zostawi go w Grobie — zostanie wskrzeszony.",
+                "en": "God will not leave him in the Grave — he will be resurrected.",
+                "sv": "Gud ska inte lämna honom kvar i graven – han ska uppväckas.",
+                "de": "Gott wird ihn nicht im Grab lassen – er wird auferweckt.",
+                "es": "Dios no lo dejará en la Tumba: será resucitado."
+              }
+            }
+          ]
         },
         {
           "year": 33,
@@ -2015,7 +2174,23 @@
             "sv": "Helig ande utgjuts över lärjungarna i Jerusalem. Omkring 3 000 döps den dagen.",
             "de": "Heiliger Geist wird auf die Jünger in Jerusalem ausgegossen. An diesem Tag lassen sich etwa 3 000 taufen.",
             "es": "Se derrama espíritu santo sobre los discípulos en Jerusalén. Ese día se bautizan unas 3.000 personas."
-          }
+          },
+          "prophecies": [
+            {
+              "ref": "joe 2:28, 29",
+              "written": {
+                "year": -820,
+                "qualifier": "approx"
+              },
+              "text": {
+                "pl": "Bóg wyleje swojego ducha na ludzi wszelkiego rodzaju — Piotr cytuje to proroctwo w dniu Pięćdziesiątnicy.",
+                "en": "God will pour out his spirit on all sorts of people — Peter quotes this prophecy on the day of Pentecost.",
+                "sv": "Gud ska utgjuta sin ande över alla slags människor – Petrus citerar denna profetia på pingstdagen.",
+                "de": "Gott wird seinen Geist auf alle Arten von Menschen ausgießen – Petrus zitiert diese Prophezeiung zu Pfingsten.",
+                "es": "Dios derramará su espíritu sobre toda clase de personas; Pedro cita esta profecía el día de Pentecostés."
+              }
+            }
+          ]
         },
         {
           "year": 36,
@@ -2036,7 +2211,23 @@
             "sv": "Den romerske officeren Kornelius blir den förste oomskurne icke-jude som får helig ande. Daniels 70:e ”vecka” tar slut.",
             "de": "Der römische Offizier Kornelius erhält als erster unbeschnittener Nichtjude heiligen Geist. Daniels 70. „Woche“ endet.",
             "es": "El oficial romano Cornelio es el primer gentil incircunciso que recibe espíritu santo. Termina la «semana» 70 de Daniel."
-          }
+          },
+          "prophecies": [
+            {
+              "ref": "dan 9:27",
+              "written": {
+                "year": -536,
+                "qualifier": "approx"
+              },
+              "text": {
+                "pl": "Przez ostatni, 70. „tydzień” (29–36 n.e.) przymierze obejmuje szczególnie Żydów; potem dobra nowina trafia do ludzi z narodów.",
+                "en": "During the last, 70th “week” (29–36 C.E.) the covenant favors the Jews; after that the good news goes to people of the nations.",
+                "sv": "Under den sista, 70:e ”veckan” (29–36 v.t.) gäller förbundet särskilt judarna; därefter når de goda nyheterna människor från nationerna.",
+                "de": "Während der letzten, 70. „Woche“ (29–36 u. Z.) gilt der Bund besonders den Juden; danach erreicht die gute Botschaft Menschen aus den Nationen.",
+                "es": "Durante la última «semana», la 70 (29-36 E.C.), el pacto favorece a los judíos; después, las buenas noticias llegan a gente de las naciones."
+              }
+            }
+          ]
         },
         {
           "year": 47,
@@ -2078,7 +2269,23 @@
             "sv": "Jesu profetia uppfylls: Jerusalem och templet förstörs. De kristna, som lydde hans varning, hade redan flytt.",
             "de": "Jesu Prophezeiung erfüllt sich: Jerusalem und der Tempel werden zerstört. Die Christen, die seine Warnung beachteten, waren zuvor geflohen.",
             "es": "Se cumple la profecía de Jesús: Jerusalén y el templo son destruidos. Los cristianos, que hicieron caso de su advertencia, ya habían huido."
-          }
+          },
+          "prophecies": [
+            {
+              "ref": "dan 9:26",
+              "written": {
+                "year": -536,
+                "qualifier": "approx"
+              },
+              "text": {
+                "pl": "Po zgładzeniu Mesjasza miasto i świątynia zostaną zniszczone.",
+                "en": "After the Messiah is cut off, the city and the holy place will be destroyed.",
+                "sv": "Efter att Messias har dödats ska staden och den heliga platsen förstöras.",
+                "de": "Nachdem der Messias weggetilgt worden ist, werden Stadt und heilige Stätte zerstört.",
+                "es": "Después de que el Mesías sea eliminado, la ciudad y el lugar santo serán destruidos."
+              }
+            }
+          ]
         },
         {
           "year": 98,

@@ -321,6 +321,34 @@
       "sv": "Nästa steg",
       "de": "Nächster Schritt",
       "es": "Paso siguiente"
+    },
+    "prophecyBtn": {
+      "pl": "Spełnione proroctwa ({n})",
+      "en": "Fulfilled prophecies ({n})",
+      "sv": "Uppfyllda profetior ({n})",
+      "de": "Erfüllte Prophezeiungen ({n})",
+      "es": "Profecías cumplidas ({n})"
+    },
+    "prophecyWritten": {
+      "pl": "zapisane {date}",
+      "en": "written {date}",
+      "sv": "nedskrivet {date}",
+      "de": "aufgeschrieben {date}",
+      "es": "escrito {date}"
+    },
+    "prophecyEarlier": {
+      "pl": "{n} wcześniej",
+      "en": "{n} earlier",
+      "sv": "{n} tidigare",
+      "de": "{n} früher",
+      "es": "{n} antes"
+    },
+    "prophecyMore": {
+      "pl": "ponad",
+      "en": "more than",
+      "sv": "över",
+      "de": "über",
+      "es": "más de"
     }
   },
   "years": {
@@ -622,6 +650,20 @@
       "sv": "Rom",
       "de": "Rö",
       "es": "Ro"
+    },
+    "zec": {
+      "pl": "Za",
+      "en": "Zec",
+      "sv": "Sak",
+      "de": "Sach",
+      "es": "Zac"
+    },
+    "joe": {
+      "pl": "Jl",
+      "en": "Joe",
+      "sv": "Joel",
+      "de": "Joe",
+      "es": "Joe"
     }
   },
   "adamYears": {

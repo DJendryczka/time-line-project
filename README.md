@@ -53,6 +53,7 @@ Wydarzenie w `data/events.json`:
 - **Brak tłumaczenia:** pokaże się wersja polska.
 - **Epoka bez dat:** `"start": null, "end": null`.
 - **`"thread": {"id": "gen315", "step": 3, "note": {…}, "refs": […]}`** dodaje do karty złotą ramkę nitki proroctwa z numerem kroku i przyciskami do poprzedniego/następnego kroku.
+- **`"prophecies": [{"ref": "mic 5:2", "written": {"year": -717, "qualifier": "before"}, "text": {…}}]`** dodaje rozwijaną listę „Spełnione proroctwa” z datą zapisania i liczbą lat przed wydarzeniem.
 - **Scena kosmosu:** kolejne wydarzenia z `"scene": "cosmos"` tworzą jedną animowaną scenę. `sceneState` i `stages[].state` wybierają etap animacji: `void`, `quarks`, `hadrons`, `atoms`, `stars`, `galaxies`, `solar`, `earth`, `day1`–`day6`, `eden`.
 - **`"image": "images/creation/day4"`** w wydarzeniu sceny: w tym miejscu zamiast animacji pojawia się obraz. Rozszerzenie można pominąć, wtedy strona próbuje .webp, .jpg i .png.
 - Wydarzenia wyświetlają się w kolejności z pliku. Odstęp między datowanymi wydarzeniami rośnie z liczbą lat.
@@ -72,7 +73,7 @@ Wydarzenie w `data/events.json`:
 - [ ] Minimapa w prawdziwej skali
 - [x] Oś aż do dziś: królowie, niewola, Jezus, odstępstwo, współcześni Świadkowie Jehowy (dane z raportu 2025 — aktualizować co rok)
 - [ ] Sekcja „Czy Ewangelie są wiarygodne?”: Ewangelie jako starożytne biografie, Jezus u Tacyta i Józefa Flawiusza, znaleziska archeologiczne (inskrypcja Piłata, ossuarium Kajfasza, sadzawki Siloam i Betesda), „kryterium kłopotliwości”, uczciwie także argumenty sceptyków; 5 języków
-- [ ] „Spełnione proroctwo”: przy wydarzeniach z życia Jezusa przycisk pokazujący werset z Pism Hebrajsko-Aramejskich i rok jego zapisania (np. Mi 5:2, Dn 9:25, Iz 53, Ps 22:18, Ps 34:20, Za 11:12, 13, Za 12:10); 5 języków
+- [x] „Spełnione proroctwo”: przy wydarzeniach z życia Jezusa przycisk pokazujący werset z Pism Hebrajsko-Aramejskich i rok jego zapisania (np. Mi 5:2, Dn 9:25, Iz 53, Ps 22:18, Ps 34:20, Za 11:12, 13, Za 12:10); 5 języków
 - [x] Nitka proroctwa z Rdz 3:15 (6 kroków do 1914; ostatni krok — zmiażdżenie głowy — dojdzie z epoką „Przyszłość”) przez całą oś: Eden (obietnica „potomstwa”) → 33 n.e. (zranienie w piętę) → 1914 (Szatan zrzucony na ziemię) → przyszłość (1000 lat, zmiażdżenie głowy); powiązane wersety: Ps 110:1, Za 9:9, 10, Dn 7:13, 14, Łk 19:11, 12, Rz 16:20, Obj 12:7–12, 20:1–3, 10; 5 języków
 - [x] Wydarzenie „Wieża Babel — pomieszanie języków” przy narodzinach Pelega (Rdz 10:25; 11:1–9), z notką: jeden język do Babel, hebrajski jako pierwotny język wg „Wnikliwego poznawania Pism”, najstarsze pismo (Sumer, Egipt) i uczciwie różnice w datowaniu; 5 języków
 - [ ] Epoka „Przyszłość” wg Objawienia: Armagedon (Obj 16:14, 16; 19:11–21), Szatan uwięziony w otchłani (Obj 20:1–3), 1000-letnie panowanie Chrystusa i zmartwychwstanie (Obj 20:4–6; Dz 24:15; Jn 5:28, 29), przywrócenie raju na ziemi (Iz 65:21–25; Obj 21:3, 4), ostateczna próba po 1000 lat (Obj 20:7–9), Szatan w jeziorze ognia (Obj 20:10), Jezus przekazuje Królestwo Jehowie (1 Kor 15:24–28); bez dat; 5 języków

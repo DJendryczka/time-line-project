@@ -157,8 +157,39 @@ function buildCard(event, className) {
   const desc = tr(event.description);
   if (desc) card.append(el("p", "event__desc", desc));
   appendRefs(card, event.refs);
+  if (event.prophecies?.length) card.append(buildProphecies(event));
   if (event.thread) card.append(buildThreadBox(event.thread));
   return card;
+}
+
+/* ---------- Spełnione proroctwa ----------
+   Rozwijana lista: werset, kiedy go zapisano i ile lat wcześniej, oraz co zapowiadał. */
+function buildProphecies(event) {
+  const details = el("details", "prophecy");
+  details.append(el("summary", "prophecy__summary", ui("prophecyBtn").replace("{n}", event.prophecies.length)));
+  const list = el("ul", "prophecy__list");
+  const target = eventYear(event);
+
+  event.prophecies.forEach((p) => {
+    const li = el("li", "prophecy__item");
+    const w = p.written ?? {};
+    const head = el("p", "prophecy__head");
+    head.append(el("strong", "prophecy__ref", formatRef(p.ref)));
+
+    if (isDated(w.year) && isDated(target)) {
+      const years = yearsBetween(w.year, target);
+      const prefix = w.qualifier === "before" ? `${ui("prophecyMore")} `
+        : w.qualifier ? `${tr(state.i18n.years.approx)} ` : "";
+      const when = ui("prophecyWritten").replace("{date}", formatYear(w.year, w.qualifier));
+      const earlier = ui("prophecyEarlier").replace("{n}", prefix + formatDuration(years));
+      head.append(el("span", "prophecy__when", ` · ${when} · ${earlier}`));
+    }
+    li.append(head, el("p", "prophecy__text", tr(p.text)));
+    list.append(li);
+  });
+
+  details.append(list);
+  return details;
 }
 
 /* ---------- Nitka proroctwa (np. Rdz 3:15) ----------

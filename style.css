@@ -414,6 +414,46 @@ a { color: inherit; }
   box-shadow: 0 0 0 5px var(--page-bg), 0 0 14px var(--accent);
 }
 
+/* Spełnione proroctwa: rozwijana lista w karcie */
+.prophecy {
+  --prophecy: #9fd3ff;
+  margin-top: 0.9rem;
+  border: 1px solid rgba(159, 211, 255, 0.3);
+  border-radius: 10px;
+  background: rgba(159, 211, 255, 0.06);
+  text-align: left;
+}
+
+.prophecy__summary {
+  padding: 0.55rem 0.9rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--prophecy);
+  cursor: pointer;
+  list-style: none;
+}
+
+.prophecy__summary::-webkit-details-marker { display: none; }
+.prophecy__summary::before { content: "▸ "; display: inline-block; transition: transform 0.2s; }
+.prophecy[open] .prophecy__summary::before { transform: rotate(90deg); }
+
+.prophecy__list {
+  display: grid;
+  gap: 0.7rem;
+  padding: 0 0.9rem 0.8rem;
+  list-style: none;
+}
+
+.prophecy__head { font-size: 0.82rem; }
+.prophecy__ref { color: var(--prophecy); }
+.prophecy__when { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+.prophecy__text {
+  margin-top: 0.15rem;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
 /* Nitka proroctwa: wyróżniona ramka w karcie (złoty kolor, niezależny od epoki) */
 .thread {
   --thread: #f0cf73;
