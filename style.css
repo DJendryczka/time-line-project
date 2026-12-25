@@ -299,6 +299,7 @@ a { color: inherit; }
 
 .era__header {
   position: relative;
+  z-index: 2;   /* nad linią osi */
   padding-left: calc(var(--axis-x) * 2 + 0.5rem);
   margin-bottom: var(--space-lg);
 }
@@ -903,9 +904,32 @@ a { color: inherit; }
   :root { --axis-x: 50%; }
 
   .era__header {
-    padding-left: 0;
+    padding: 2.2rem 0 0;
     text-align: center;
-    padding-top: 2.2rem;
+  }
+
+  /* Tekst nagłówka w „karcie”, za którą chowa się linia osi */
+  .era__header > :not(.next-btn) {
+    position: relative;
+    width: fit-content;
+    max-width: 40rem;
+    margin-inline: auto;
+  }
+
+  .era__header::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 2.2rem;
+    bottom: -0.8rem;
+    left: 50%;
+    width: min(44rem, 100%);
+    transform: translateX(-50%);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    background: color-mix(in srgb, var(--page-bg) 88%, transparent);
+    backdrop-filter: blur(6px);
+    transition: background-color 1.2s ease;
   }
 
   .era__header::before { top: 0; }

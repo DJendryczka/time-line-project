@@ -1445,7 +1445,37 @@
             "de": "Nach den wichtigsten Eroberungen erhält Kaleb Hebron und die Stämme ihr Erbteil.",
             "es": "Tras las principales conquistas, Caleb recibe Hebrón y las tribus su porción."
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "krolestwo",
+      "start": -1117,
+      "end": -617,
+      "color": "#1e0f12",
+      "accent": "#e8838f",
+      "title": {
+        "pl": "Królestwo Izraela",
+        "en": "The kingdom of Israel",
+        "sv": "Kungariket Israel",
+        "de": "Das Königreich Israel",
+        "es": "El reino de Israel"
+      },
+      "subtitle": {
+        "pl": "Od Saula do pierwszej niewoli",
+        "en": "From Saul to the first exile",
+        "sv": "Från Saul till den första fångenskapen",
+        "de": "Von Saul bis zur ersten Verbannung",
+        "es": "De Saúl al primer destierro"
+      },
+      "summary": {
+        "pl": "Izraelem rządzą królowie. Jehowa obiecuje Dawidowi królestwo trwające na zawsze, Salomon buduje świątynię, ale naród się dzieli i coraz bardziej odchodzi od Boga.",
+        "en": "Kings rule Israel. Jehovah promises David a kingdom lasting forever, Solomon builds the temple, but the nation splits and drifts further from God.",
+        "sv": "Kungar styr Israel. Jehova lovar David ett kungarike som ska bestå för alltid, Salomo bygger templet, men folket splittras och vänder sig alltmer bort från Gud.",
+        "de": "Könige regieren Israel. Jehova verheißt David ein Königreich für immer, Salomo baut den Tempel, doch das Volk spaltet sich und entfernt sich immer mehr von Gott.",
+        "es": "Reyes gobiernan Israel. Jehová promete a David un reino eterno, Salomón construye el templo, pero la nación se divide y se aleja cada vez más de Dios."
+      },
+      "events": [
         {
           "year": -1117,
           "refs": [
@@ -1466,37 +1496,7 @@
             "de": "Das Volk verlangt einen König „wie alle Nationen“. Samuel salbt Saul.",
             "es": "El pueblo exige un rey «como todas las naciones». Samuel unge a Saúl."
           }
-        }
-      ]
-    },
-    {
-      "id": "krolestwo",
-      "start": -1117,
-      "end": -617,
-      "color": "#1e0f12",
-      "accent": "#e8838f",
-      "title": {
-        "pl": "Królestwo Izraela",
-        "en": "The kingdom of Israel",
-        "sv": "Kungariket Israel",
-        "de": "Das Königreich Israel",
-        "es": "El reino de Israel"
-      },
-      "subtitle": {
-        "pl": "Od Dawida do pierwszej niewoli",
-        "en": "From David to the first exile",
-        "sv": "Från David till den första fångenskapen",
-        "de": "Von David bis zur ersten Verbannung",
-        "es": "De David al primer destierro"
-      },
-      "summary": {
-        "pl": "Izraelem rządzą królowie. Jehowa obiecuje Dawidowi królestwo trwające na zawsze, Salomon buduje świątynię, ale naród się dzieli i coraz bardziej odchodzi od Boga.",
-        "en": "Kings rule Israel. Jehovah promises David a kingdom lasting forever, Solomon builds the temple, but the nation splits and drifts further from God.",
-        "sv": "Kungar styr Israel. Jehova lovar David ett kungarike som ska bestå för alltid, Salomo bygger templet, men folket splittras och vänder sig alltmer bort från Gud.",
-        "de": "Könige regieren Israel. Jehova verheißt David ein Königreich für immer, Salomo baut den Tempel, doch das Volk spaltet sich und entfernt sich immer mehr von Gott.",
-        "es": "Reyes gobiernan Israel. Jehová promete a David un reino eterno, Salomón construye el templo, pero la nación se divide y se aleja cada vez más de Dios."
-      },
-      "events": [
+        },
         {
           "year": -1077,
           "refs": [
