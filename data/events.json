@@ -3,7 +3,8 @@
     "source": "Chronologia wg „Wnikliwe poznawanie Pism”",
     "yearFormat": "year: ujemne = p.n.e., dodatnie = n.e., null = czas nieokreślony. Roku 0 nie ma.",
     "refs": "Kod księgi (gen, exo, joh…) + rozdział:werset. Skróty w każdym języku są w data/i18n.json → books.",
-    "scene": "Kolejne wydarzenia z \"scene\": \"cosmos\" tworzą jedną animowaną scenę (cosmos.js). sceneState / stages[].state = etap animacji."
+    "scene": "Kolejne wydarzenia z \"scene\": \"cosmos\" tworzą jedną animowaną scenę (cosmos.js). sceneState / stages[].state = etap animacji.",
+    "thread": "Wydarzenia z \"thread\": {\"id\": \"gen315\", \"step\": n} tworzą nitkę proroctwa z Rdz 3:15 (kolejne kroki połączone przyciskami)."
   },
   "eras": [
     {
@@ -496,6 +497,20 @@
             "sv": "Eva och sedan Adam bryter Guds enda förbud. De drivs ut ur trädgården, men Jehova förutsäger genast en ”avkomma” som ska reparera skadan.",
             "de": "Eva und dann Adam übertreten Gottes einziges Verbot. Sie werden aus dem Garten vertrieben, doch Jehova kündigt sofort einen „Nachkommen“ an, der den Schaden beheben wird.",
             "es": "Eva, y después Adán, desobedecen la única prohibición de Dios. Son expulsados del jardín, pero Jehová anuncia enseguida una «descendencia» que reparará el daño."
+          },
+          "thread": {
+            "id": "gen315",
+            "step": 1,
+            "note": {
+              "pl": "Obietnica: „potomstwo” kobiety zmiażdży głowę węża, a wąż zrani je w piętę. Od tej chwili trwa wrogość między nimi.",
+              "en": "The promise: the woman’s “offspring” will crush the serpent’s head, and the serpent will strike him in the heel. From this moment the enmity begins.",
+              "sv": "Löftet: kvinnans ”avkomma” ska krossa ormens huvud, och ormen ska hugga honom i hälen. Från denna stund råder fiendskap mellan dem.",
+              "de": "Die Verheißung: Der „Nachkomme“ der Frau wird der Schlange den Kopf zermalmen, und die Schlange wird ihn an der Ferse verwunden. Von nun an herrscht Feindschaft.",
+              "es": "La promesa: la «descendencia» de la mujer aplastará la cabeza de la serpiente, y la serpiente le herirá en el talón. Desde ese momento hay enemistad entre ellos."
+            },
+            "refs": [
+              "gen 3:15"
+            ]
           }
         },
         {
@@ -924,6 +939,28 @@
           }
         },
         {
+          "year": -2269,
+          "qualifier": "after",
+          "refs": [
+            "gen 10:8-10",
+            "gen 11:1-9"
+          ],
+          "title": {
+            "pl": "Wieża Babel",
+            "en": "The tower of Babel",
+            "sv": "Babels torn",
+            "de": "Der Turm von Babel",
+            "es": "La torre de Babel"
+          },
+          "description": {
+            "pl": "Pod przywództwem Nimroda ludzie budują miasto i wieżę, by „wsławić swoje imię” wbrew Bogu. Jehowa miesza ich język i rozprasza ich po ziemi. Do tej pory cała ludzkość mówiła jednym językiem — według „Wnikliwego poznawania Pism” tym, który później nazwano hebrajskim, bo język Sema nie został pomieszany. Archeolodzy znajdują najstarsze pismo w Sumerze i Egipcie, choć datują je inaczej niż chronologia biblijna.",
+            "en": "Led by Nimrod, people build a city and a tower to “make a celebrated name” for themselves in defiance of God. Jehovah confuses their language and scatters them over the earth. Until then all mankind spoke one language — according to Insight on the Scriptures, the one later called Hebrew, since Shem’s language was not confused. Archaeologists find the oldest writing in Sumer and Egypt, though they date it differently from Bible chronology.",
+            "sv": "Under Nimrods ledning bygger människorna en stad och ett torn för att ”skapa sig ett namn” i trots mot Gud. Jehova förbistrar deras språk och sprider ut dem över jorden. Fram till dess talade hela mänskligheten ett språk – enligt Insikt i Skrifterna det som senare kallades hebreiska, eftersom Sems språk inte förbistrades. Arkeologer hittar den äldsta skriften i Sumer och Egypten, men daterar den annorlunda än den bibliska kronologin.",
+            "de": "Unter der Führung Nimrods bauen Menschen eine Stadt und einen Turm, um sich „einen berühmten Namen“ zu machen – Gott zum Trotz. Jehova verwirrt ihre Sprache und zerstreut sie über die Erde. Bis dahin sprach die ganze Menschheit eine Sprache – laut Einsichten über die Heilige Schrift die später Hebräisch genannte, da Sems Sprache nicht verwirrt wurde. Archäologen finden die älteste Schrift in Sumer und Ägypten, datieren sie aber anders als die biblische Chronologie.",
+            "es": "Bajo la dirección de Nemrod, la gente construye una ciudad y una torre para «hacerse un nombre célebre» desafiando a Dios. Jehová confunde su idioma y los dispersa por la tierra. Hasta entonces toda la humanidad hablaba un solo idioma; según Perspicacia, el que después se llamó hebreo, pues el idioma de Sem no fue confundido. Los arqueólogos hallan la escritura más antigua en Sumer y Egipto, aunque la fechan de otra manera que la cronología bíblica."
+          }
+        },
+        {
           "year": -2020,
           "refs": [
             "gen 9:28, 29"
@@ -983,6 +1020,21 @@
             "sv": "75 år gammal korsar Abram Eufrat på väg till Kanaan. Förbundet med Abraham träder i kraft.",
             "de": "Mit 75 Jahren überquert Abram auf dem Weg nach Kanaan den Euphrat. Der Abrahamische Bund tritt in Kraft.",
             "es": "A los 75 años, Abram cruza el Éufrates camino de Canaán. Entra en vigor el pacto abrahámico."
+          },
+          "thread": {
+            "id": "gen315",
+            "step": 2,
+            "note": {
+              "pl": "Potomstwo przyjdzie przez Abrahama: „przez twoje potomstwo będą się błogosławić wszystkie narody”.",
+              "en": "The offspring will come through Abraham: “by means of your offspring all nations of the earth will obtain a blessing.”",
+              "sv": "Avkomman ska komma genom Abraham: ”genom din avkomma ska alla jordens nationer bli välsignade”.",
+              "de": "Der Nachkomme wird durch Abraham kommen: „durch deinen Nachkommen werden sich alle Nationen der Erde segnen“.",
+              "es": "La descendencia vendrá por medio de Abrahán: «por medio de tu descendencia todas las naciones de la tierra se bendecirán»."
+            },
+            "refs": [
+              "gen 22:18",
+              "gal 3:16"
+            ]
           }
         }
       ]
@@ -1486,7 +1538,21 @@
             "de": "David erobert Jerusalem. Jehova verheißt ihm, dass sein Thron für immer bestehen wird – ein Hinweis auf den Messias.",
             "es": "David conquista Jerusalén. Jehová le promete que su trono durará para siempre, lo que apunta al Mesías."
           },
-          "qualifier": "approx"
+          "qualifier": "approx",
+          "thread": {
+            "id": "gen315",
+            "step": 3,
+            "note": {
+              "pl": "Linia zawęża się do rodu Dawida. Z niego wyjdzie Król, którego tron będzie trwał na zawsze.",
+              "en": "The line narrows to David’s family. From it will come the King whose throne will last forever.",
+              "sv": "Linjen smalnar av till Davids släkt. Ur den ska den kung komma vars tron ska bestå för alltid.",
+              "de": "Die Linie verengt sich auf die Familie Davids. Aus ihr kommt der König, dessen Thron für immer bestehen wird.",
+              "es": "La línea se reduce a la familia de David. De ella vendrá el Rey cuyo trono durará para siempre."
+            },
+            "refs": [
+              "2sa 7:12, 13"
+            ]
+          }
         },
         {
           "year": -1037,
@@ -1878,6 +1944,20 @@
             "sv": "Jesus döps och smörjs med helig ande – precis efter Daniels 69 ”årsveckor”.",
             "de": "Jesus wird getauft und mit heiligem Geist gesalbt – genau nach Daniels 69 „Jahrwochen“.",
             "es": "Jesús es bautizado y ungido con espíritu santo, justo al cumplirse las 69 «semanas de años» de Daniel."
+          },
+          "thread": {
+            "id": "gen315",
+            "step": 4,
+            "note": {
+              "pl": "Jezus zostaje namaszczony duchem świętym. Pojawia się główna część obiecanego potomstwa.",
+              "en": "Jesus is anointed with holy spirit. The primary part of the promised offspring appears.",
+              "sv": "Jesus smörjs med helig ande. Den främsta delen av den utlovade avkomman framträder.",
+              "de": "Jesus wird mit heiligem Geist gesalbt. Der Hauptteil des verheißenen Nachkommen erscheint.",
+              "es": "Jesús es ungido con espíritu santo. Aparece la parte principal de la descendencia prometida."
+            },
+            "refs": [
+              "gal 3:16"
+            ]
           }
         },
         {
@@ -1899,6 +1979,21 @@
             "sv": "Den 14 nisan dör Jesus som en lösen för mänskligheten. På tredje dagen uppväcker Jehova honom.",
             "de": "Am 14. Nisan stirbt Jesus als Lösegeld für die Menschheit. Am dritten Tag auferweckt ihn Jehova.",
             "es": "El 14 de nisán, Jesús muere como rescate por la humanidad. Al tercer día, Jehová lo resucita."
+          },
+          "thread": {
+            "id": "gen315",
+            "step": 5,
+            "note": {
+              "pl": "Zranienie w piętę: wąż doprowadza do śmierci Jezusa, ale Jehowa go wskrzesza. Rana nie jest ostateczna.",
+              "en": "The heel wound: the serpent brings about Jesus’ death, but Jehovah resurrects him. The wound is not permanent.",
+              "sv": "Hälsåret: ormen orsakar Jesu död, men Jehova uppväcker honom. Såret är inte bestående.",
+              "de": "Die Wunde an der Ferse: Die Schlange führt den Tod Jesu herbei, doch Jehova auferweckt ihn. Die Wunde ist nicht endgültig.",
+              "es": "La herida en el talón: la serpiente causa la muerte de Jesús, pero Jehová lo resucita. La herida no es permanente."
+            },
+            "refs": [
+              "gen 3:15",
+              "act 2:24"
+            ]
           }
         },
         {
@@ -2253,6 +2348,21 @@
             "sv": "”Nationernas fastställda tider” tar slut – 2 520 år efter 607 f.v.t. Jesus kröns till kung i himlen, och på jorden bryter första världskriget ut – början på ”de sista dagarna”.",
             "de": "Die „bestimmten Zeiten der Nationen“ enden – 2 520 Jahre nach 607 v. u. Z. Jesus wird im Himmel als König eingesetzt, und auf der Erde bricht der Erste Weltkrieg aus – der Beginn der „letzten Tage“.",
             "es": "Terminan los «tiempos señalados de las naciones»: 2.520 años después del 607 a. E.C. Jesús es entronizado como Rey en el cielo, y en la tierra estalla la Primera Guerra Mundial, el comienzo de los «últimos días»."
+          },
+          "thread": {
+            "id": "gen315",
+            "step": 6,
+            "note": {
+              "pl": "Jezus jako Król zrzuca Szatana z nieba na ziemię; wąż wie, że zostało mu niewiele czasu. Ostatni krok — zmiażdżenie głowy — jest jeszcze przed nami.",
+              "en": "As King, Jesus hurls Satan from heaven to the earth; the serpent knows he has a short time. The final step — crushing the head — is still ahead.",
+              "sv": "Som kung slungar Jesus ner Satan från himlen till jorden; ormen vet att han har kort tid kvar. Det sista steget – att huvudet krossas – ligger ännu framför oss.",
+              "de": "Als König schleudert Jesus Satan vom Himmel auf die Erde; die Schlange weiß, dass ihr nur noch wenig Zeit bleibt. Der letzte Schritt – das Zermalmen des Kopfes – steht noch bevor.",
+              "es": "Como Rey, Jesús arroja a Satanás del cielo a la tierra; la serpiente sabe que le queda poco tiempo. El último paso, el aplastamiento de la cabeza, aún está por llegar."
+            },
+            "refs": [
+              "rev 12:9, 12",
+              "rom 16:20"
+            ]
           }
         },
         {

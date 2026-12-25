@@ -157,7 +157,48 @@ function buildCard(event, className) {
   const desc = tr(event.description);
   if (desc) card.append(el("p", "event__desc", desc));
   appendRefs(card, event.refs);
+  if (event.thread) card.append(buildThreadBox(event.thread));
   return card;
+}
+
+/* ---------- Nitka proroctwa (np. Rdz 3:15) ----------
+   Ramka w karcie: numer kroku, wyjaśnienie i przyciski do poprzedniego/następnego kroku.
+   Numeracja i przyciski są uzupełniane w addThreadNav, gdy znana jest liczba kroków. */
+function buildThreadBox(thread) {
+  const box = el("aside", "thread");
+  box.dataset.thread = thread.id;
+  box.dataset.step = thread.step;
+  box.append(el("p", "thread__label"), el("p", "thread__note", tr(thread.note)));
+  appendRefs(box, thread.refs);
+  box.append(el("div", "thread__nav"));
+  return box;
+}
+
+function addThreadNav(container) {
+  const groups = new Map();
+  container.querySelectorAll(".thread").forEach((box) => {
+    const id = box.dataset.thread;
+    if (!groups.has(id)) groups.set(id, []);
+    groups.get(id).push(box);
+  });
+
+  groups.forEach((boxes) => {
+    boxes.sort((a, b) => a.dataset.step - b.dataset.step);
+    boxes.forEach((box, i) => {
+      box.querySelector(".thread__label").textContent = ui("threadLabel")
+        .replace("{n}", i + 1)
+        .replace("{total}", boxes.length);
+      const nav = box.querySelector(".thread__nav");
+      const link = (target, key, cls) => {
+        const btn = el("button", `thread__btn ${cls}`, ui(key));
+        btn.type = "button";
+        btn.addEventListener("click", () => scrollToStop(target.closest(".event") ?? target));
+        nav.append(btn);
+      };
+      if (boxes[i - 1]) link(boxes[i - 1], "threadPrev", "thread__btn--prev");
+      if (boxes[i + 1]) link(boxes[i + 1], "threadNext", "thread__btn--next");
+    });
+  });
 }
 
 function appendRefs(card, refsData) {
@@ -465,6 +506,7 @@ function mountTimeline({ animate = true } = {}) {
   const container = document.getElementById("timeline");
   renderTimeline(container);
   addNextButtons(container);
+  addThreadNav(container);
   state.scenes = [...container.querySelectorAll(".cosmos")].map((root) => window.Cosmos.mount(root));
   watchEras(container);
   watchReveals(container, animate);

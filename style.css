@@ -414,6 +414,58 @@ a { color: inherit; }
   box-shadow: 0 0 0 5px var(--page-bg), 0 0 14px var(--accent);
 }
 
+/* Nitka proroctwa: wyróżniona ramka w karcie (złoty kolor, niezależny od epoki) */
+.thread {
+  --thread: #f0cf73;
+  margin-top: 0.9rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid rgba(240, 207, 115, 0.35);
+  border-left: 3px solid var(--thread);
+  border-radius: 10px;
+  background: rgba(240, 207, 115, 0.07);
+  text-align: left;
+}
+
+.thread__label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--thread);
+}
+
+.thread__note {
+  margin-top: 0.3rem;
+  font-size: var(--fs-sm);
+  line-height: 1.55;
+}
+
+.thread .event__refs { justify-content: flex-start; }
+
+.thread__nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.thread__btn {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid rgba(240, 207, 115, 0.45);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--thread);
+  font: 600 0.78rem/1.2 var(--font-body);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.thread__btn:hover { background: rgba(240, 207, 115, 0.14); }
+.thread__btn--prev::before { content: "← "; }
+.thread__btn--next { margin-left: auto; }
+.thread__btn--next::after { content: " →"; }
+
 /* Strzałka „dalej” pod tekstem */
 .next-btn {
   display: grid;

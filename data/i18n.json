@@ -300,6 +300,27 @@
       "sv": "levde {n}",
       "de": "lebte {n}",
       "es": "vivió {n}"
+    },
+    "threadLabel": {
+      "pl": "Proroctwo z Rodzaju 3:15 — krok {n} z {total}",
+      "en": "The Genesis 3:15 prophecy — step {n} of {total}",
+      "sv": "Profetian i 1 Moseboken 3:15 – steg {n} av {total}",
+      "de": "Die Prophezeiung aus 1. Mose 3:15 – Schritt {n} von {total}",
+      "es": "La profecía de Génesis 3:15: paso {n} de {total}"
+    },
+    "threadPrev": {
+      "pl": "Poprzedni krok",
+      "en": "Previous step",
+      "sv": "Föregående steg",
+      "de": "Vorheriger Schritt",
+      "es": "Paso anterior"
+    },
+    "threadNext": {
+      "pl": "Następny krok",
+      "en": "Next step",
+      "sv": "Nästa steg",
+      "de": "Nächster Schritt",
+      "es": "Paso siguiente"
     }
   },
   "years": {
@@ -594,6 +615,13 @@
       "sv": "2Ti",
       "de": "2Ti",
       "es": "2Ti"
+    },
+    "rom": {
+      "pl": "Rz",
+      "en": "Ro",
+      "sv": "Rom",
+      "de": "Rö",
+      "es": "Ro"
     }
   },
   "adamYears": {
