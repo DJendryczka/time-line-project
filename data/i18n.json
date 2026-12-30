@@ -371,36 +371,36 @@
       "de": "Heute",
       "es": "Hoy"
     },
-    "todayDays": {
+    "todayNote": {
+      "pl": "Według publikacji Świadków Jehowy Adam został stworzony w 4026 r. p.n.e., prawdopodobnie jesienią. Dlatego nowy rok dolicza się tu 1 października.",
+      "en": "According to the publications of Jehovah’s Witnesses, Adam was created in 4026 B.C.E., likely in the autumn. That is why a new year is added here on October 1.",
+      "sv": "Enligt Jehovas vittnens publikationer skapades Adam 4026 f.v.t., troligen på hösten. Därför läggs ett nytt år till här den 1 oktober.",
+      "de": "Laut den Veröffentlichungen der Zeugen Jehovas wurde Adam 4026 v. u. Z. erschaffen, wahrscheinlich im Herbst. Deshalb kommt hier am 1. Oktober ein neues Jahr hinzu.",
+      "es": "Según las publicaciones de los testigos de Jehová, Adán fue creado en 4026 a. E.C., probablemente en otoño. Por eso aquí se suma un año nuevo el 1 de octubre."
+    },
+    "todayYears": {
       "pl": {
-        "one": "dzień od stworzenia Adama",
-        "few": "dni od stworzenia Adama",
-        "many": "dni od stworzenia Adama",
-        "other": "dnia od stworzenia Adama"
+        "one": "rok od stworzenia Adama",
+        "few": "lata od stworzenia Adama",
+        "many": "lat od stworzenia Adama",
+        "other": "roku od stworzenia Adama"
       },
       "en": {
-        "one": "day since Adam’s creation",
-        "other": "days since Adam’s creation"
+        "one": "year since Adam’s creation",
+        "other": "years since Adam’s creation"
       },
       "sv": {
-        "one": "dag sedan Adams skapelse",
-        "other": "dagar sedan Adams skapelse"
+        "one": "år sedan Adams skapelse",
+        "other": "år sedan Adams skapelse"
       },
       "de": {
-        "one": "Tag seit Adams Erschaffung",
-        "other": "Tage seit Adams Erschaffung"
+        "one": "Jahr seit Adams Erschaffung",
+        "other": "Jahre seit Adams Erschaffung"
       },
       "es": {
-        "one": "día desde la creación de Adán",
-        "other": "días desde la creación de Adán"
+        "one": "año desde la creación de Adán",
+        "other": "años desde la creación de Adán"
       }
-    },
-    "todayNote": {
-      "pl": "Liczba jest przybliżona. Według publikacji Świadków Jehowy Adam został stworzony prawdopodobnie jesienią 4026 r. p.n.e. Dokładny dzień nie jest znany, dlatego liczymy od 1 października.",
-      "en": "The number is approximate. According to the publications of Jehovah’s Witnesses, Adam was likely created in the autumn of 4026 B.C.E. The exact day is unknown, so the count starts from October 1.",
-      "sv": "Antalet är ungefärligt. Enligt Jehovas vittnens publikationer skapades Adam troligen hösten 4026 f.v.t. Den exakta dagen är okänd, så vi räknar från den 1 oktober.",
-      "de": "Die Zahl ist ungefähr. Laut den Veröffentlichungen der Zeugen Jehovas wurde Adam wahrscheinlich im Herbst 4026 v. u. Z. erschaffen. Der genaue Tag ist unbekannt, daher wird ab dem 1. Oktober gezählt.",
-      "es": "La cifra es aproximada. Según las publicaciones de los testigos de Jehová, Adán fue creado probablemente en el otoño de 4026 a. E.C. No se conoce el día exacto, por lo que contamos desde el 1 de octubre."
     }
   },
   "years": {

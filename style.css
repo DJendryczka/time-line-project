@@ -645,7 +645,7 @@ a { color: inherit; }
 
 .today__date::first-letter { text-transform: uppercase; }
 
-.today__days {
+.today__years {
   margin-top: 1.1rem;
   font-size: clamp(2.4rem, 1.8rem + 3vw, 3.8rem);
   font-weight: 700;

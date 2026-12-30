@@ -144,16 +144,12 @@ function renderEvent(event, prev) {
 }
 
 /* ---------- Karta „Dzisiaj” ----------
-   Dzisiejsza data z urządzenia czytelnika i liczba dni od stworzenia Adama.
-   Dzień stworzenia nie jest znany: przyjęto 1 października 4026 p.n.e. */
-const DAY_MS = 86400000;
-const ADAM_DAY = { month: 9, day: 1 }; // miesiące w JS liczą się od 0: 9 = październik
+   Dzisiejsza data z urządzenia czytelnika i liczba pełnych lat od stworzenia Adama.
+   Adam: prawdopodobnie jesień 4026 p.n.e., więc kolejny rok przybywa 1 października. */
+const ADAM_MONTH = 9; // miesiące w JS liczą się od 0: 9 = październik
 
-function daysSinceAdam(now = new Date()) {
-  // Północ UTC po obu stronach, żeby zmiana czasu nie przesuwała wyniku
-  const start = new Date(Date.UTC(2000, ADAM_DAY.month, ADAM_DAY.day));
-  start.setUTCFullYear(toAstro(ADAM_YEAR));
-  return Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - start) / DAY_MS);
+function yearsSinceAdam(now = new Date()) {
+  return sinceAdam(now.getFullYear()) - (now.getMonth() < ADAM_MONTH ? 1 : 0);
 }
 
 function buildTodayCard(event) {
@@ -162,8 +158,7 @@ function buildTodayCard(event) {
     el("p", "event__year", ui("todayLabel")),
     el("h3", "event__title", tr(event.title)),
     el("p", "today__date"),
-    el("p", "event__am today__am"),
-    el("p", "today__days"),
+    el("p", "today__years"),
     el("p", "today__label"),
     el("p", "today__note", ui("todayNote"))
   );
@@ -173,15 +168,14 @@ function buildTodayCard(event) {
 
 function fillToday(card) {
   const now = new Date();
-  const days = daysSinceAdam(now);
-  const forms = ui("todayDays");
+  const years = yearsSinceAdam(now);
+  const forms = ui("todayYears");
   card.dataset.day = now.toDateString();
   card.querySelector(".today__date").textContent = new Intl.DateTimeFormat(state.lang, {
     weekday: "long", day: "numeric", month: "long", year: "numeric",
   }).format(now);
-  card.querySelector(".today__am").textContent = formatAdamYears({ year: now.getFullYear() });
-  card.querySelector(".today__days").textContent = new Intl.NumberFormat(state.lang).format(days);
-  card.querySelector(".today__label").textContent = forms[new Intl.PluralRules(state.lang).select(days)] ?? forms.other;
+  card.querySelector(".today__years").textContent = String(years);
+  card.querySelector(".today__label").textContent = forms[new Intl.PluralRules(state.lang).select(years)] ?? forms.other;
 }
 
 // Strona otwarta przez północ: sama przechodzi na nowy dzień
