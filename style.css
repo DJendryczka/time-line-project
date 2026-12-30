@@ -390,24 +390,22 @@ a { color: inherit; }
   backdrop-filter: blur(4px);
 }
 
+/* Data wydarzenia: mały nagłówek wersalikami — spójny z zakresem dat epoki.
+   Szeryfowa czcionka ozdobna (Cormorant) zostaje tylko w dużych rozmiarach:
+   intro, tytuły epok i etapów kosmosu. W kartach wszystko jest w Inter. */
 .event__year {
-  font-family: var(--font-display);
-  font-size: var(--fs-lg);
-  font-weight: 700;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
   color: var(--accent);
   transition: color 1.2s ease;
 }
 
-/* Wydarzenia bez daty: „czas nieokreślony” */
-.event--undated .event__year {
-  font-size: var(--fs-sm);
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-style: italic;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  opacity: 0.85;
-}
+/* Wydarzenia bez daty: „czas nieokreślony” / „W przyszłości” */
+.event--undated .event__year { opacity: 0.85; }
 
 .event--undated::before {
   background: var(--page-bg);
@@ -542,10 +540,16 @@ a { color: inherit; }
 .era__am { margin-top: 0.15rem; }
 
 .event__title {
+  font-family: var(--font-body);
   font-size: var(--fs-lg);
-  font-weight: 600;
-  margin-block: 0.15rem 0.4rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-block: 0.3rem 0.4rem;
 }
+
+/* Tytuły etapów kosmosu (Kwarki, Galaktyki…) są duże — tam szeryf zostaje */
+.cosmos__card--stage .event__title { font-family: var(--font-display); }
 
 .event__desc {
   color: rgba(236, 230, 218, 0.82);
@@ -645,8 +649,8 @@ a { color: inherit; }
 }
 
 .pop__stats strong {
-  font-family: var(--font-display);
-  font-size: 1.35em;
+  font-size: 1.15em;
+  font-weight: 700;
   color: var(--accent);
 }
 
@@ -1058,8 +1062,7 @@ a { color: inherit; }
 .lifespans__year { margin: 0.3rem 0 0.7rem; }
 
 .lifespans__year-main {
-  font-family: var(--font-display);
-  font-size: 1.6rem;
+  font-size: 1.35rem;
   font-weight: 700;
   line-height: 1.1;
   color: var(--accent);
