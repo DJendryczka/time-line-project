@@ -1429,6 +1429,40 @@ a { color: inherit; }
   body.lifespans-docked .timeline { width: min(var(--content-width), 100vw - 27rem); }
 }
 
+.minimap .minimap__tick.is-covered { opacity: 0; }
+
+/* Pod minimapą jest obraz (dni stwarzania, Eden; klasę ustawia cosmos.js):
+   ciemne daty na jasnym tle, bo obrazy są u góry jasne, a u dołu ciemne */
+.minimap__scale,
+.minimap__tick { transition: background-color 0.4s, color 0.4s, box-shadow 0.4s, opacity 0.2s; }
+
+body.on-image .minimap__scale {
+  background: #14141f;
+  box-shadow: 0 0 0 1.5px rgba(20, 20, 31, 0.75);
+}
+
+body.on-image .minimap__era { opacity: 0.9; }
+body.on-image .minimap__era:hover,
+body.on-image .minimap__era[aria-current] { opacity: 1; }
+
+body.on-image .minimap__tick {
+  padding: 0.2rem 0.4rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: #14141f;
+  font-weight: 600;
+}
+
+body.on-image .minimap__tick::after { background: #14141f; }
+
+body.on-image .cosmos__note {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: #14141f;
+  opacity: 1;
+}
+
 /* =========================================================
    5. STOPKA
    ========================================================= */

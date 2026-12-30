@@ -129,6 +129,12 @@
         label.textContent = formatYear(year, vague ? "approx" : null);
       }
 
+      // Data z podziałki znika, gdy zasłania ją etykieta znacznika
+      const at = marker.offsetTop + marker.offsetHeight / 2;
+      scale.querySelectorAll(".minimap__tick").forEach((tick) => {
+        tick.classList.toggle("is-covered", Math.abs(scale.offsetTop + tick.offsetTop - at) < 22);
+      });
+
       if (era.id !== lastId) {
         lastId = era.id;
         nav.querySelectorAll(".minimap__era").forEach((btn) => {

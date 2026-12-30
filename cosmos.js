@@ -758,6 +758,9 @@
         }
       });
       cover = clamp(cover);
+      // Obraz wypełnia ekran (i jeszcze nie ciemnieje w zakończeniu) → minimapa zmienia kolory
+      const darkening = outroIndex > 0 ? clamp(current - (outroIndex - 1)) : 0;
+      document.body.classList.toggle("on-image", cover > 0.45 && darkening < 0.5);
       if (images.shade) images.shade.style.opacity = cover.toFixed(3);
       canvas.style.opacity = (1 - cover).toFixed(3);
 
@@ -814,6 +817,7 @@
     function stopLoop() {
       running = false;
       cancelAnimationFrame(rafId);
+      document.body.classList.remove("on-image");
     }
 
     // Animacja działa tylko, gdy scena jest na ekranie
