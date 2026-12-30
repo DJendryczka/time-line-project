@@ -3307,13 +3307,40 @@
         "es": "Según Apocalipsis y otras profecías"
       },
       "summary": {
-        "pl": "Biblia zapowiada, że Bóg usunie zło, a ziemia znów stanie się rajem — takim, jaki był w Edenie. Dat tych wydarzeń nikt nie zna, ale ich kolejność jest opisana.",
-        "en": "The Bible foretells that God will remove wickedness and that the earth will again become a paradise — as it was in Eden. No one knows the dates of these events, but their order is described.",
-        "sv": "Bibeln förutsäger att Gud ska ta bort ondskan och att jorden åter ska bli ett paradis – som i Eden. Ingen känner datumen för dessa händelser, men deras ordning beskrivs.",
-        "de": "Die Bibel sagt voraus, dass Gott die Bosheit beseitigen und die Erde wieder zu einem Paradies machen wird – wie in Eden. Niemand kennt die Daten dieser Ereignisse, aber ihre Reihenfolge wird beschrieben.",
-        "es": "La Biblia predice que Dios eliminará la maldad y que la tierra volverá a ser un paraíso, como en Edén. Nadie conoce las fechas de estos acontecimientos, pero su orden está descrito."
+        "pl": "Biblia zapowiada, że Bóg usunie zło, a ziemia znów stanie się rajem — takim, jaki był w Edenie. Dat nikt nie zna. Biblia podaje główne etapy, ale nie dokładną kolejność wszystkich szczegółów.",
+        "en": "The Bible foretells that God will remove wickedness and that the earth will again become a paradise — as it was in Eden. No one knows the dates. The Bible gives the main stages, but not the exact order of every detail.",
+        "sv": "Bibeln förutsäger att Gud ska ta bort ondskan och att jorden åter ska bli ett paradis – som i Eden. Ingen känner datumen. Bibeln anger huvudstegen, men inte den exakta ordningen för alla detaljer.",
+        "de": "Die Bibel sagt voraus, dass Gott die Bosheit beseitigen und die Erde wieder zu einem Paradies machen wird – wie in Eden. Niemand kennt die Daten. Die Bibel nennt die Hauptetappen, aber nicht die genaue Reihenfolge aller Einzelheiten.",
+        "es": "La Biblia predice que Dios eliminará la maldad y que la tierra volverá a ser un paraíso, como en Edén. Nadie conoce las fechas. La Biblia indica las etapas principales, pero no el orden exacto de todos los detalles."
       },
       "events": [
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości · moment niepewny",
+            "en": "In the future · timing uncertain",
+            "sv": "I framtiden · tidpunkten osäker",
+            "de": "In der Zukunft · Zeitpunkt ungewiss",
+            "es": "En el futuro · momento incierto"
+          },
+          "refs": [
+            "1th 5:2, 3"
+          ],
+          "title": {
+            "pl": "„Pokój i bezpieczeństwo!”",
+            "en": "“Peace and security!”",
+            "sv": "”Fred och säkerhet!”",
+            "de": "„Frieden und Sicherheit!“",
+            "es": "«¡Paz y seguridad!»"
+          },
+          "description": {
+            "pl": "Narody ogłoszą „pokój i bezpieczeństwo”, a potem przyjdzie nagła zagłada. Może się to stać tuż przed wielkim uciskiem albo dopiero po zniszczeniu fałszywej religii — tego na pewno nie wiemy.",
+            "en": "The nations will proclaim “peace and security,” and then sudden destruction will come. This may happen just before the great tribulation or only after false religion has been destroyed — we do not know for sure.",
+            "sv": "Nationerna kommer att utropa ”fred och säkerhet”, och sedan kommer plötslig förintelse. Det kan ske strax före den stora vedermödan eller först efter att den falska religionen har förstörts – vi vet inte säkert.",
+            "de": "Die Nationen werden „Frieden und Sicherheit“ ausrufen, dann kommt plötzliche Vernichtung. Das kann kurz vor der großen Drangsal geschehen oder erst nach der Vernichtung der falschen Religion – sicher wissen wir es nicht.",
+            "es": "Las naciones proclamarán «paz y seguridad», y entonces vendrá una destrucción repentina. Puede ocurrir justo antes de la gran tribulación o solo después de la destrucción de la religión falsa; no lo sabemos con seguridad."
+          }
+        },
         {
           "year": null,
           "dateLabel": {
@@ -3340,6 +3367,202 @@
             "sv": "En vedermöda som inte har förekommit sedan världens början inleds med att den falska religionen – ”det stora Babylon” – förstörs.",
             "de": "Eine Drangsal, wie es sie seit Anfang der Welt nicht gegeben hat, beginnt mit der Vernichtung der falschen Religion – „Babylon der Großen“.",
             "es": "Una tribulación como no ha ocurrido desde el principio del mundo comienza con la destrucción de la religión falsa, «Babilonia la Grande»."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "mat 24:22"
+          ],
+          "title": {
+            "pl": "Dni ucisku zostają skrócone",
+            "en": "The days are cut short",
+            "sv": "Dagarna förkortas",
+            "de": "Die Tage werden verkürzt",
+            "es": "Los días se acortan"
+          },
+          "description": {
+            "pl": "Jehowa przerywa pierwszą fazę ucisku, żeby jego słudzy nie zginęli razem z fałszywą religią. Nastaje krótki czas względnego spokoju. Nie wiadomo, jak długo potrwa.",
+            "en": "Jehovah cuts short the first phase of the tribulation so that his servants do not perish along with false religion. A brief time of relative calm follows. How long it will last is not known.",
+            "sv": "Jehova avbryter vedermödans första fas så att hans tjänare inte går under tillsammans med den falska religionen. En kort tid av relativt lugn följer. Hur länge den varar är inte känt.",
+            "de": "Jehova verkürzt die erste Phase der Drangsal, damit seine Diener nicht zusammen mit der falschen Religion umkommen. Es folgt eine kurze Zeit relativer Ruhe. Wie lange sie dauert, ist nicht bekannt.",
+            "es": "Jehová acorta la primera fase de la tribulación para que sus siervos no mueran junto con la religión falsa. Sigue un breve período de relativa calma. No se sabe cuánto durará."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "eze 33:33",
+            "exo 12:38"
+          ],
+          "title": {
+            "pl": "Niektórzy mogą jeszcze stanąć po stronie Jehowy",
+            "en": "Some may still take Jehovah’s side",
+            "sv": "Några kan fortfarande ta ställning för Jehova",
+            "de": "Manche können sich noch auf Jehovas Seite stellen",
+            "es": "Algunos aún podrían ponerse de parte de Jehová"
+          },
+          "description": {
+            "pl": "Kto zobaczy upadek „Babilonu Wielkiego”, może sobie przypomnieć, że Świadkowie Jehowy od dawna o tym mówili, i zmienić nastawienie — tak jak wielu nie-Izraelitów, którzy wyszli z Egiptu razem z Izraelem.",
+            "en": "Those who see the fall of “Babylon the Great” may recall that Jehovah’s Witnesses had long spoken about it, and have a change of heart — like the many non-Israelites who left Egypt with Israel.",
+            "sv": "De som ser ”det stora Babylon” falla kan komma ihåg att Jehovas vittnen länge har talat om det och ändra inställning – precis som många icke-israeliter som lämnade Egypten tillsammans med Israel.",
+            "de": "Wer den Untergang „Babylons der Großen“ sieht, erinnert sich vielleicht daran, dass Jehovas Zeugen schon lange davon gesprochen haben, und ändert seine Einstellung – wie die vielen Nichtisraeliten, die mit Israel aus Ägypten zogen.",
+            "es": "Quienes vean la caída de «Babilonia la Grande» quizás recuerden que los testigos de Jehová llevaban mucho tiempo hablando de ello y cambien de actitud, como los muchos no israelitas que salieron de Egipto con Israel."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości · moment niepewny",
+            "en": "In the future · timing uncertain",
+            "sv": "I framtiden · tidpunkten osäker",
+            "de": "In der Zukunft · Zeitpunkt ungewiss",
+            "es": "En el futuro · momento incierto"
+          },
+          "refs": [
+            "rev 16:21"
+          ],
+          "title": {
+            "pl": "Orędzie jak grad",
+            "en": "A message like hail",
+            "sv": "Ett budskap som hagel",
+            "de": "Eine Botschaft wie Hagel",
+            "es": "Un mensaje como granizo"
+          },
+          "description": {
+            "pl": "Prawdopodobnie zmieni się treść głoszenia: zamiast dobrej nowiny o Królestwie zabrzmi dobitne orędzie sądu. Możliwe, że to ono sprowokuje narody do ataku. Szczegóły poznamy dopiero wtedy.",
+            "en": "The message being preached will likely change: instead of the good news of the Kingdom, a hard-hitting judgment message. It may be what provokes the nations to attack. The details will be known only then.",
+            "sv": "Budskapet som predikas kommer troligen att förändras: i stället för de goda nyheterna om Guds kungarike blir det ett kraftfullt domsbudskap. Kanske är det detta som provocerar nationerna till angrepp. Detaljerna får vi veta först då.",
+            "de": "Die gepredigte Botschaft wird sich wahrscheinlich ändern: statt der guten Botschaft vom Königreich eine schonungslose Gerichtsbotschaft. Möglicherweise provoziert gerade sie die Nationen zum Angriff. Einzelheiten werden erst dann bekannt.",
+            "es": "Es probable que cambie el mensaje que se predica: en vez de las buenas noticias del Reino, un contundente mensaje de juicio. Quizás sea eso lo que provoque el ataque de las naciones. Los detalles se sabrán solo entonces."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości · moment niepewny",
+            "en": "In the future · timing uncertain",
+            "sv": "I framtiden · tidpunkten osäker",
+            "de": "In der Zukunft · Zeitpunkt ungewiss",
+            "es": "En el futuro · momento incierto"
+          },
+          "refs": [
+            "luk 21:25-28",
+            "mat 24:29, 30"
+          ],
+          "title": {
+            "pl": "Znaki na słońcu, księżycu i gwiazdach",
+            "en": "Signs in sun, moon, and stars",
+            "sv": "Tecken i sol, måne och stjärnor",
+            "de": "Zeichen an Sonne, Mond und Sternen",
+            "es": "Señales en el sol, la luna y las estrellas"
+          },
+          "description": {
+            "pl": "Ludzie mdleją ze strachu, a słudzy Boga podnoszą głowy, bo zbliża się ich wyzwolenie. Nie wiemy, czy będą to dosłowne zjawiska na niebie ani kiedy dokładnie wystąpią.",
+            "en": "People become faint out of fear, but God’s servants lift up their heads because their deliverance is near. We do not know whether these will be literal signs in the sky or exactly when they will occur.",
+            "sv": "Människor blir vanmäktiga av skräck, men Guds tjänare lyfter sina huvuden, för deras befrielse närmar sig. Vi vet inte om det blir bokstavliga tecken på himlen eller exakt när de inträffar.",
+            "de": "Menschen vergehen vor Angst, doch Gottes Diener heben ihren Kopf, weil ihre Befreiung naht. Ob es buchstäbliche Zeichen am Himmel sein werden und wann genau sie auftreten, wissen wir nicht.",
+            "es": "La gente se desmaya de miedo, pero los siervos de Dios levantan la cabeza porque su liberación se acerca. No sabemos si serán señales literales en el cielo ni cuándo ocurrirán exactamente."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "mat 25:31-34",
+            "mat 25:40, 46"
+          ],
+          "title": {
+            "pl": "Sąd nad owcami i kozami",
+            "en": "The sheep and the goats are judged",
+            "sv": "Fåren och getterna döms",
+            "de": "Das Urteil über Schafe und Ziegen",
+            "es": "El juicio de las ovejas y las cabras"
+          },
+          "description": {
+            "pl": "Jezus przychodzi jako Sędzia i rozdziela ludzi. „Owce” to ci, którzy wspierali jego namaszczonych braci. Wyrok zapada podczas wielkiego ucisku, przed Armagedonem, a wykonany zostanie w Armagedonie.",
+            "en": "Jesus comes as Judge and separates people. The “sheep” are those who supported his anointed brothers. The judgment is given during the great tribulation, before Armageddon, and is carried out at Armageddon.",
+            "sv": "Jesus kommer som domare och skiljer människor åt. ”Fåren” är de som har stöttat hans smorda bröder. Domen avkunnas under den stora vedermödan, före Harmageddon, och verkställs i Harmageddon.",
+            "de": "Jesus kommt als Richter und trennt die Menschen. Die „Schafe“ sind die, die seine gesalbten Brüder unterstützt haben. Das Urteil fällt während der großen Drangsal, vor Harmagedon, und wird in Harmagedon vollstreckt.",
+            "es": "Jesús viene como Juez y separa a las personas. Las «ovejas» son quienes apoyaron a sus hermanos ungidos. La sentencia se dicta durante la gran tribulación, antes de Armagedón, y se ejecuta en Armagedón."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "eze 38:10-12, 16",
+            "dan 11:44, 45",
+            "rev 16:13, 14"
+          ],
+          "title": {
+            "pl": "Atak Goga z Magog",
+            "en": "The attack of Gog of Magog",
+            "sv": "Gog i Magogs angrepp",
+            "de": "Der Angriff Gogs von Magog",
+            "es": "El ataque de Gog de Magog"
+          },
+          "description": {
+            "pl": "Koalicja narodów, nazwana w Biblii Gogiem z Magog, przypuszcza zmasowany atak na sług Jehowy na całym świecie. Wydają się bezbronni, ale ufają Jehowie. Ten atak prowadzi wprost do Armagedonu.",
+            "en": "A coalition of nations, called Gog of Magog in the Bible, launches an all-out attack on Jehovah’s servants worldwide. They seem defenseless but trust in Jehovah. This attack leads directly to Armageddon.",
+            "sv": "En koalition av nationer, som Bibeln kallar Gog i Magog, går till fullt angrepp mot Jehovas tjänare i hela världen. De verkar försvarslösa men litar på Jehova. Angreppet leder direkt till Harmageddon.",
+            "de": "Eine Koalition von Nationen, in der Bibel Gog von Magog genannt, startet einen Großangriff auf Jehovas Diener weltweit. Sie wirken schutzlos, vertrauen aber auf Jehova. Dieser Angriff führt direkt zu Harmagedon.",
+            "es": "Una coalición de naciones, a la que la Biblia llama Gog de Magog, lanza un ataque total contra los siervos de Jehová en todo el mundo. Parecen indefensos, pero confían en Jehová. Este ataque lleva directamente a Armagedón."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "W przyszłości",
+            "en": "In the future",
+            "sv": "I framtiden",
+            "de": "In der Zukunft",
+            "es": "En el futuro"
+          },
+          "refs": [
+            "mat 24:31",
+            "1th 4:15-17",
+            "rev 17:14"
+          ],
+          "title": {
+            "pl": "Ostatni pomazańcy zabrani do nieba",
+            "en": "The last anointed ones are taken to heaven",
+            "sv": "De sista smorda tas till himlen",
+            "de": "Die letzten Gesalbten kommen in den Himmel",
+            "es": "Los últimos ungidos son llevados al cielo"
+          },
+          "description": {
+            "pl": "W którymś momencie po rozpoczęciu ataku Goga pomazańcy, którzy są jeszcze na ziemi, zostają zebrani do nieba. Komplet 144 000 stanie u boku Jezusa w wojnie Armagedonu.",
+            "en": "At some point after Gog’s attack begins, the anointed ones still on earth are gathered to heaven. The full number of 144,000 will be at Jesus’ side in the war of Armageddon.",
+            "sv": "Någon gång efter att Gogs angrepp har börjat samlas de smorda som är kvar på jorden till himlen. Alla 144 000 är då vid Jesus sida i Harmageddonkriget.",
+            "de": "Irgendwann nach Beginn von Gogs Angriff werden die Gesalbten, die noch auf der Erde sind, in den Himmel geholt. Die vollständigen 144 000 stehen dann im Krieg von Harmagedon an der Seite Jesu.",
+            "es": "En algún momento después de que empiece el ataque de Gog, los ungidos que queden en la tierra son reunidos en el cielo. Los 144.000 al completo estarán al lado de Jesús en la guerra de Armagedón."
           }
         },
         {
