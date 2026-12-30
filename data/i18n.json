@@ -356,6 +356,13 @@
       "sv": "Uppskattat antal människor",
       "de": "Geschätzte Zahl der Menschen",
       "es": "Población estimada"
+    },
+    "whenScience": {
+      "pl": "Według naukowców",
+      "en": "According to scientists",
+      "sv": "Enligt forskarna",
+      "de": "Laut Wissenschaftlern",
+      "es": "Según los científicos"
     }
   },
   "years": {

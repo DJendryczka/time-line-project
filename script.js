@@ -245,13 +245,35 @@ function appendRefs(card, refsData) {
    Kolejne wydarzenia z "scene": "cosmos" tworzą jeden blok: przyklejone płótno
    w tle i karty przewijane nad nim. Każda karta = jeden etap animacji. */
 
+// Legenda kolorów cząstek pod opisem etapu
+function buildLegend(items) {
+  const list = el("ul", "cosmos__legend");
+  items.forEach((item) => {
+    const li = el("li");
+    item.color.forEach((color) => {
+      const dot = el("span", "cosmos__dot");
+      dot.style.background = color;
+      li.append(dot);
+    });
+    li.append(el("span", null, tr(item.label)));
+    list.append(li);
+  });
+  return list;
+}
+
 function renderCosmos(events, era) {
   const steps = [];
   events.forEach((event) => {
     steps.push({ state: event.sceneState, image: event.image, card: buildCard(event, "cosmos__card event--undated") });
     (event.stages ?? []).forEach((stage) => {
       const card = el("article", "cosmos__card cosmos__card--stage");
+      if (stage.when) {
+        const when = el("p", "cosmos__when", tr(stage.when));
+        when.prepend(el("span", "cosmos__when-src", ui("whenScience")));
+        card.append(when);
+      }
       card.append(el("h3", "event__title", tr(stage.title)), el("p", "event__desc", tr(stage.text)));
+      if (stage.legend) card.append(buildLegend(stage.legend));
       appendRefs(card, stage.refs);
       steps.push({ state: stage.state, card });
     });

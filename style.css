@@ -933,6 +933,33 @@ a { color: inherit; }
   pointer-events: auto;
 }
 
+/* Czas etapu według naukowców + legenda cząstek */
+.cosmos__when {
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.cosmos__when-src {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.cosmos__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  margin-top: 0.7rem;
+  list-style: none;
+  font-size: 0.82rem;
+}
+
+.cosmos__legend li { display: flex; align-items: center; gap: 0.3rem; }
+.cosmos__dot { width: 8px; height: 8px; border-radius: 50%; }
+
 .cosmos__card--stage .event__title {
   font-size: var(--fs-xl);
   color: var(--accent);

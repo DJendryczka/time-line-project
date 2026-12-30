@@ -95,34 +95,100 @@
             "es": "Creación del universo"
           },
           "description": {
-            "pl": "Bóg stwarza niebiosa i ziemię. Biblia nie opisuje, jak to zrobił, ale podkreśla Jego ogromną moc i energię. Przewijaj dalej, by zobaczyć, jak mogło to wyglądać.",
-            "en": "God creates the heavens and the earth. The Bible doesn’t say how he did it, but it highlights his immense power and energy. Keep scrolling to see how it may have looked.",
-            "sv": "Gud skapar himlarna och jorden. Bibeln säger inte hur han gjorde det, men framhåller hans enorma kraft och energi. Scrolla vidare för att se hur det kan ha sett ut.",
-            "de": "Gott erschafft Himmel und Erde. Die Bibel sagt nicht, wie er es tat, hebt aber seine gewaltige Macht und Energie hervor. Scroll weiter, um zu sehen, wie es ausgesehen haben könnte.",
-            "es": "Dios crea los cielos y la tierra. La Biblia no dice cómo lo hizo, pero destaca su inmenso poder y energía. Sigue desplazándote para ver cómo pudo haber sido."
+            "pl": "Bóg stwarza niebiosa i ziemię. Biblia nie opisuje, jak to zrobił, ale podkreśla Jego ogromną moc i energię. Według naukowców wszechświat był kiedyś niezwykle gorący i gęsty, a sama przestrzeń wciąż się rozszerza. Przewijaj dalej: kolejne etapy pokazują, co mówi dziś nauka.",
+            "en": "God creates the heavens and the earth. The Bible doesn’t say how he did it, but it highlights his immense power and energy. According to scientists, the universe was once extremely hot and dense, and space itself is still expanding. Keep scrolling: the next stages show what science says today.",
+            "sv": "Gud skapar himlarna och jorden. Bibeln säger inte hur han gjorde det, men framhåller hans enorma kraft och energi. Enligt forskarna var universum en gång extremt hett och tätt, och själva rymden utvidgas fortfarande. Scrolla vidare: de följande stegen visar vad vetenskapen säger i dag.",
+            "de": "Gott erschafft Himmel und Erde. Die Bibel sagt nicht, wie er es tat, hebt aber seine gewaltige Macht und Energie hervor. Laut Wissenschaftlern war das Universum einst extrem heiß und dicht, und der Raum selbst dehnt sich noch immer aus. Scroll weiter: Die nächsten Etappen zeigen, was die Wissenschaft heute sagt.",
+            "es": "Dios crea los cielos y la tierra. La Biblia no dice cómo lo hizo, pero destaca su inmenso poder y energía. Según los científicos, el universo fue una vez extremadamente caliente y denso, y el propio espacio sigue expandiéndose. Sigue desplazándote: las siguientes etapas muestran lo que dice hoy la ciencia."
           },
           "scene": "cosmos",
           "sceneState": "void",
           "stages": [
             {
               "state": "quarks",
+              "when": {
+                "pl": "Pierwsze milionowe części sekundy",
+                "en": "First millionths of a second",
+                "sv": "De första miljondelarna av en sekund",
+                "de": "Erste Millionstelsekunden",
+                "es": "Primeras millonésimas de segundo"
+              },
               "title": {
-                "pl": "Kwarki",
-                "en": "Quarks",
-                "sv": "Kvarkar",
-                "de": "Quarks",
-                "es": "Quarks"
+                "pl": "Kwarki i gluony",
+                "en": "Quarks and gluons",
+                "sv": "Kvarkar och gluoner",
+                "de": "Quarks und Gluonen",
+                "es": "Quarks y gluones"
               },
               "text": {
-                "pl": "Najmniejsze znane cegiełki materii. Fizycy uważają, że na samym początku wypełniały wszechświat jak gorąca, gęsta „zupa”.",
-                "en": "The smallest known building blocks of matter. Physicists believe that at the very start they filled the universe like a hot, dense “soup.”",
-                "sv": "Materiens minsta kända byggstenar. Fysiker tror att de i allra första början fyllde universum som en het, tät ”soppa”.",
-                "de": "Die kleinsten bekannten Bausteine der Materie. Physiker gehen davon aus, dass sie ganz am Anfang das Universum wie eine heiße, dichte „Suppe“ füllten.",
-                "es": "Los componentes más pequeños conocidos de la materia. Los físicos creen que al principio llenaban el universo como una «sopa» caliente y densa."
-              }
+                "pl": "Gorąca, gęsta „zupa”: kwarki, gluony, które przenoszą siłę między kwarkami, a także elektrony, neutrina i światło. Taką plazmę kwarkowo-gluonową fizycy odtwarzają na ułamek sekundy w CERN.",
+                "en": "A hot, dense “soup”: quarks, gluons, which carry the force between quarks, and also electrons, neutrinos, and light. Physicists at CERN recreate this quark-gluon plasma for a fraction of a second.",
+                "sv": "En het, tät ”soppa”: kvarkar, gluoner, som förmedlar kraften mellan kvarkarna, och även elektroner, neutriner och ljus. Vid CERN återskapar fysiker denna kvark-gluonplasma under en bråkdel av en sekund.",
+                "de": "Eine heiße, dichte „Suppe“: Quarks, Gluonen, die die Kraft zwischen den Quarks übertragen, sowie Elektronen, Neutrinos und Licht. Am CERN stellen Physiker dieses Quark-Gluon-Plasma für Sekundenbruchteile her.",
+                "es": "Una «sopa» caliente y densa: quarks, gluones, que transmiten la fuerza entre los quarks, y también electrones, neutrinos y luz. En el CERN, los físicos recrean este plasma de quarks y gluones durante una fracción de segundo."
+              },
+              "legend": [
+                {
+                  "color": [
+                    "#ff5f5f",
+                    "#5fe68c",
+                    "#6e96ff"
+                  ],
+                  "label": {
+                    "pl": "kwarki",
+                    "en": "quarks",
+                    "sv": "kvarkar",
+                    "de": "Quarks",
+                    "es": "quarks"
+                  }
+                },
+                {
+                  "color": [
+                    "#ffaa3c"
+                  ],
+                  "label": {
+                    "pl": "gluony",
+                    "en": "gluons",
+                    "sv": "gluoner",
+                    "de": "Gluonen",
+                    "es": "gluones"
+                  }
+                },
+                {
+                  "color": [
+                    "#5fe1ff"
+                  ],
+                  "label": {
+                    "pl": "elektrony",
+                    "en": "electrons",
+                    "sv": "elektroner",
+                    "de": "Elektronen",
+                    "es": "electrones"
+                  }
+                },
+                {
+                  "color": [
+                    "#fff3c4"
+                  ],
+                  "label": {
+                    "pl": "fotony (światło)",
+                    "en": "photons (light)",
+                    "sv": "fotoner (ljus)",
+                    "de": "Photonen (Licht)",
+                    "es": "fotones (luz)"
+                  }
+                }
+              ]
             },
             {
               "state": "hadrons",
+              "when": {
+                "pl": "Przed upływem pierwszej sekundy",
+                "en": "Within the first second",
+                "sv": "Inom den första sekunden",
+                "de": "Innerhalb der ersten Sekunde",
+                "es": "Antes del primer segundo"
+              },
               "title": {
                 "pl": "Protony i neutrony",
                 "en": "Protons and neutrons",
@@ -131,15 +197,46 @@
                 "es": "Protones y neutrones"
               },
               "text": {
-                "pl": "Kwarki łączą się po trzy. Tak powstają protony i neutrony — jądra przyszłych atomów.",
-                "en": "Quarks bind together in threes, forming protons and neutrons — the nuclei of future atoms.",
-                "sv": "Kvarkar binds samman tre och tre och bildar protoner och neutroner – kärnorna i framtida atomer.",
-                "de": "Quarks verbinden sich zu dritt zu Protonen und Neutronen – den Kernen künftiger Atome.",
-                "es": "Los quarks se unen de tres en tres y forman protones y neutrones, los núcleos de los futuros átomos."
+                "pl": "Wszechświat stygnie i gluony spajają kwarki po trzy. Powstają protony i neutrony. Elektrony i światło nadal krążą między nimi swobodnie.",
+                "en": "The universe cools, and gluons bind quarks together in threes. Protons and neutrons form. Electrons and light still move freely among them.",
+                "sv": "Universum svalnar och gluonerna binder samman kvarkarna tre och tre. Protoner och neutroner bildas. Elektroner och ljus rör sig fortfarande fritt mellan dem.",
+                "de": "Das Universum kühlt ab, und Gluonen binden je drei Quarks aneinander. Protonen und Neutronen entstehen. Elektronen und Licht bewegen sich weiter frei zwischen ihnen.",
+                "es": "El universo se enfría y los gluones unen los quarks de tres en tres. Se forman protones y neutrones. Los electrones y la luz siguen moviéndose libremente entre ellos."
+              }
+            },
+            {
+              "state": "nuclei",
+              "when": {
+                "pl": "Pierwsze minuty",
+                "en": "The first minutes",
+                "sv": "De första minuterna",
+                "de": "Die ersten Minuten",
+                "es": "Los primeros minutos"
+              },
+              "title": {
+                "pl": "Pierwsze jądra",
+                "en": "The first nuclei",
+                "sv": "De första atomkärnorna",
+                "de": "Die ersten Atomkerne",
+                "es": "Los primeros núcleos"
+              },
+              "text": {
+                "pl": "Część protonów i neutronów łączy się w jądra helu: dwa protony i dwa neutrony. Pojedyncze protony to jądra wodoru. Wodór stanowi ok. 75% masy zwykłej materii, a hel ok. 25%. Mgła elektronów rozprasza światło, więc wszechświat jest nieprzejrzysty.",
+                "en": "Some protons and neutrons join to form helium nuclei: two protons and two neutrons. Single protons are hydrogen nuclei. Hydrogen makes up about 75% of the mass of ordinary matter and helium about 25%. A fog of electrons scatters light, so the universe is opaque.",
+                "sv": "En del protoner och neutroner förenas till heliumkärnor: två protoner och två neutroner. Enskilda protoner är vätekärnor. Väte utgör omkring 75 % av den vanliga materiens massa och helium omkring 25 %. En dimma av elektroner sprider ljuset, så universum är ogenomskinligt.",
+                "de": "Ein Teil der Protonen und Neutronen verbindet sich zu Heliumkernen: zwei Protonen und zwei Neutronen. Einzelne Protonen sind Wasserstoffkerne. Wasserstoff macht etwa 75 % der Masse der gewöhnlichen Materie aus, Helium etwa 25 %. Ein Nebel aus Elektronen streut das Licht, daher ist das Universum undurchsichtig.",
+                "es": "Algunos protones y neutrones se unen y forman núcleos de helio: dos protones y dos neutrones. Los protones sueltos son núcleos de hidrógeno. El hidrógeno constituye cerca del 75 % de la masa de la materia ordinaria, y el helio, cerca del 25 %. Una niebla de electrones dispersa la luz, así que el universo es opaco."
               }
             },
             {
               "state": "atoms",
+              "when": {
+                "pl": "Po ok. 380 000 lat",
+                "en": "After about 380,000 years",
+                "sv": "Efter omkring 380 000 år",
+                "de": "Nach etwa 380 000 Jahren",
+                "es": "Tras unos 380.000 años"
+              },
               "title": {
                 "pl": "Atomy",
                 "en": "Atoms",
@@ -148,15 +245,22 @@
                 "es": "Átomos"
               },
               "text": {
-                "pl": "Jądra przyciągają elektrony. Powstają pierwsze atomy — głównie wodoru i helu — i wszechświat staje się przejrzysty dla światła.",
-                "en": "Nuclei capture electrons. The first atoms form — mostly hydrogen and helium — and the universe becomes transparent to light.",
-                "sv": "Kärnorna fångar elektroner. De första atomerna bildas – mest väte och helium – och universum blir genomskinligt för ljus.",
-                "de": "Kerne fangen Elektronen ein. Die ersten Atome entstehen – vor allem Wasserstoff und Helium – und das Universum wird durchsichtig für Licht.",
-                "es": "Los núcleos capturan electrones. Se forman los primeros átomos, sobre todo de hidrógeno y helio, y el universo se vuelve transparente a la luz."
+                "pl": "Jest już na tyle chłodno, że jądra wychwytują elektrony: wodór jeden, hel dwa. Powstają atomy, mgła znika i światło biegnie swobodnie. To najstarsze światło, mikrofalowe promieniowanie tła, wykrywamy do dziś.",
+                "en": "It is now cool enough for nuclei to capture electrons: hydrogen one, helium two. Atoms form, the fog clears, and light travels freely. This oldest light, the cosmic microwave background, can still be detected today.",
+                "sv": "Nu är det tillräckligt svalt för att kärnorna ska fånga in elektroner: väte en, helium två. Atomer bildas, dimman lättar och ljuset färdas fritt. Detta äldsta ljus, den kosmiska bakgrundsstrålningen, kan fortfarande observeras.",
+                "de": "Jetzt ist es kühl genug, dass Kerne Elektronen einfangen: Wasserstoff eines, Helium zwei. Atome entstehen, der Nebel lichtet sich, und das Licht breitet sich frei aus. Dieses älteste Licht, die kosmische Hintergrundstrahlung, ist bis heute messbar.",
+                "es": "Ya hace suficiente frío para que los núcleos capturen electrones: el hidrógeno uno y el helio dos. Se forman átomos, la niebla se disipa y la luz viaja libremente. Esa luz, la más antigua, es el fondo cósmico de microondas y aún puede detectarse."
               }
             },
             {
               "state": "stars",
+              "when": {
+                "pl": "Po ok. 100–200 mln lat",
+                "en": "After about 100–200 million years",
+                "sv": "Efter omkring 100–200 miljoner år",
+                "de": "Nach etwa 100–200 Millionen Jahren",
+                "es": "Tras unos 100-200 millones de años"
+              },
               "title": {
                 "pl": "Pierwsze gwiazdy",
                 "en": "The first stars",
@@ -165,11 +269,11 @@
                 "es": "Las primeras estrellas"
               },
               "text": {
-                "pl": "Grawitacja zbiera obłoki gazu, aż w ich wnętrzu zapala się synteza jądrowa. Wszechświat rozbłyska światłem gwiazd.",
-                "en": "Gravity gathers clouds of gas until nuclear fusion ignites in their cores. The universe lights up with starlight.",
-                "sv": "Gravitationen samlar gasmoln tills kärnfusion tänds i deras inre. Universum lyser upp av stjärnljus.",
-                "de": "Die Schwerkraft verdichtet Gaswolken, bis in ihrem Inneren die Kernfusion zündet. Das Universum erstrahlt im Sternenlicht.",
-                "es": "La gravedad reúne nubes de gas hasta que en su interior se enciende la fusión nuclear. El universo se ilumina con la luz de las estrellas."
+                "pl": "Grawitacja ściska obłoki wodoru i helu, aż zapala się synteza jądrowa. W gwiazdach i ich wybuchach powstają cięższe pierwiastki, np. węgiel, tlen i żelazo, z których później utworzą się planety.",
+                "en": "Gravity compresses clouds of hydrogen and helium until nuclear fusion ignites. Stars and their explosions produce heavier elements, such as carbon, oxygen, and iron, from which planets will later form.",
+                "sv": "Gravitationen pressar samman moln av väte och helium tills kärnfusionen tänds. I stjärnorna och deras explosioner bildas tyngre grundämnen, till exempel kol, syre och järn, som planeter senare ska bildas av.",
+                "de": "Die Schwerkraft verdichtet Wolken aus Wasserstoff und Helium, bis die Kernfusion zündet. In Sternen und ihren Explosionen entstehen schwerere Elemente wie Kohlenstoff, Sauerstoff und Eisen, aus denen sich später Planeten bilden.",
+                "es": "La gravedad comprime nubes de hidrógeno y helio hasta que se enciende la fusión nuclear. En las estrellas y sus explosiones se forman elementos más pesados, como carbono, oxígeno y hierro, de los que después se formarán los planetas."
               }
             },
             {
@@ -186,11 +290,18 @@
                 "es": "Galaxias"
               },
               "text": {
-                "pl": "Gwiazdy układają się w ogromne, wirujące galaktyki. Jest ich miliardy, a Jehowa zna każdą gwiazdę po imieniu.",
-                "en": "Stars gather into vast, spinning galaxies. There are billions of them, yet Jehovah knows every star by name.",
-                "sv": "Stjärnorna samlas i väldiga, roterande galaxer. Det finns miljarder av dem, men Jehova känner varje stjärna vid namn.",
-                "de": "Sterne sammeln sich in riesigen, rotierenden Galaxien. Es gibt Milliarden davon, und doch kennt Jehova jeden Stern mit Namen.",
-                "es": "Las estrellas se agrupan en enormes galaxias en rotación. Hay miles de millones, y aun así Jehová conoce cada estrella por su nombre."
+                "pl": "Grawitacja skupia gwiazdy, gaz i ciemną materię w galaktyki. Naukowcy szacują, że jest ich co najmniej setki miliardów, a Jehowa zna każdą gwiazdę po imieniu.",
+                "en": "Gravity gathers stars, gas, and dark matter into galaxies. Scientists estimate that there are at least hundreds of billions of them, yet Jehovah knows every star by name.",
+                "sv": "Gravitationen samlar stjärnor, gas och mörk materia i galaxer. Forskare uppskattar att det finns åtminstone hundratals miljarder, men Jehova känner varje stjärna vid namn.",
+                "de": "Die Schwerkraft sammelt Sterne, Gas und Dunkle Materie zu Galaxien. Wissenschaftler schätzen ihre Zahl auf mindestens Hunderte Milliarden, und doch kennt Jehova jeden Stern mit Namen.",
+                "es": "La gravedad reúne estrellas, gas y materia oscura en galaxias. Los científicos calculan que hay al menos cientos de miles de millones, y aun así Jehová conoce cada estrella por su nombre."
+              },
+              "when": {
+                "pl": "W pierwszych setkach milionów lat",
+                "en": "Within the first hundreds of millions of years",
+                "sv": "Under de första hundratals miljonerna år",
+                "de": "In den ersten Hunderten Millionen Jahren",
+                "es": "En los primeros cientos de millones de años"
               }
             }
           ]
@@ -210,11 +321,11 @@
             "es": "El sistema solar"
           },
           "description": {
-            "pl": "Słońce, Księżyc i planety należą do „niebios” z Rodzaju 1:1. Biblia nie opisuje szczegółów, ale podkreśla porządek, w jakim Jehowa ustanowił ciała niebieskie.",
-            "en": "The sun, moon, and planets are part of “the heavens” of Genesis 1:1. The Bible gives no details but highlights the order with which Jehovah set the heavenly bodies in place.",
-            "sv": "Solen, månen och planeterna hör till ”himlarna” i 1 Moseboken 1:1. Bibeln går inte in på detaljer men framhåller den ordning som Jehova gav himlakropparna.",
-            "de": "Sonne, Mond und Planeten gehören zu den „Himmeln“ aus 1. Mose 1:1. Die Bibel nennt keine Einzelheiten, hebt aber die Ordnung hervor, die Jehova den Himmelskörpern gab.",
-            "es": "El Sol, la Luna y los planetas forman parte de «los cielos» de Génesis 1:1. La Biblia no da detalles, pero destaca el orden con que Jehová estableció los cuerpos celestes."
+            "pl": "Słońce, Księżyc i planety należą do „niebios” z Rodzaju 1:1. Biblia nie opisuje szczegółów, ale podkreśla porządek, w jakim Jehowa ustanowił ciała niebieskie. Według naukowców Układ Słoneczny powstał ok. 4,6 mld lat temu z obłoku gazu i pyłu.",
+            "en": "The sun, moon, and planets are part of “the heavens” of Genesis 1:1. The Bible gives no details but highlights the order with which Jehovah set the heavenly bodies in place. According to scientists, the solar system formed about 4.6 billion years ago from a cloud of gas and dust.",
+            "sv": "Solen, månen och planeterna hör till ”himlarna” i 1 Moseboken 1:1. Bibeln går inte in på detaljer men framhåller den ordning som Jehova gav himlakropparna. Enligt forskarna bildades solsystemet för omkring 4,6 miljarder år sedan ur ett moln av gas och stoft.",
+            "de": "Sonne, Mond und Planeten gehören zu den „Himmeln“ aus 1. Mose 1:1. Die Bibel nennt keine Einzelheiten, hebt aber die Ordnung hervor, die Jehova den Himmelskörpern gab. Laut Wissenschaftlern entstand das Sonnensystem vor etwa 4,6 Milliarden Jahren aus einer Wolke aus Gas und Staub.",
+            "es": "El Sol, la Luna y los planetas forman parte de «los cielos» de Génesis 1:1. La Biblia no da detalles, pero destaca el orden con que Jehová estableció los cuerpos celestes. Según los científicos, el sistema solar se formó hace unos 4.600 millones de años a partir de una nube de gas y polvo."
           },
           "scene": "cosmos",
           "sceneState": "solar"

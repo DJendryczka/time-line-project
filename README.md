@@ -54,7 +54,7 @@ Wydarzenie w `data/events.json`:
 - **Epoka bez dat:** `"start": null, "end": null`. Własny napis zamiast „Czas nieokreślony”: `"rangeLabel"` w epoce i `"dateLabel"` w wydarzeniu (np. „W przyszłości”).
 - **`"thread": {"id": "gen315", "step": 3, "note": {…}, "refs": […]}`** dodaje do karty złotą ramkę nitki proroctwa z numerem kroku i przyciskami do poprzedniego/następnego kroku.
 - **`"prophecies": [{"ref": "mic 5:2", "written": {"year": -717, "qualifier": "before"}, "text": {…}}]`** dodaje rozwijaną listę „Spełnione proroctwa” z datą zapisania i liczbą lat przed wydarzeniem.
-- **Scena kosmosu:** kolejne wydarzenia z `"scene": "cosmos"` tworzą jedną animowaną scenę. `sceneState` i `stages[].state` wybierają etap animacji: `void`, `quarks`, `hadrons`, `atoms`, `stars`, `galaxies`, `solar`, `earth`, `day1`–`day6`, `eden`.
+- **Scena kosmosu:** kolejne wydarzenia z `"scene": "cosmos"` tworzą jedną animowaną scenę. `sceneState` i `stages[].state` wybierają etap animacji: `void`, `quarks`, `hadrons`, `nuclei`, `atoms`, `stars`, `galaxies`, `solar`, `earth`, `day1`–`day6`, `eden`.
 - **`"image": "images/creation/day4"`** w wydarzeniu sceny: w tym miejscu zamiast animacji pojawia się obraz. Rozszerzenie można pominąć, wtedy strona próbuje .webp, .jpg i .png.
 - Wydarzenia wyświetlają się w kolejności z pliku. Odstęp między datowanymi wydarzeniami rośnie z liczbą lat.
 

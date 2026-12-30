@@ -1,7 +1,7 @@
 /* =========================================================
    Kosmos — animacja cząstek sterowana przewijaniem
    Etapy (nazwy z data/events.json → sceneState / stages[].state):
-   void → quarks → hadrons → atoms → stars → galaxies → solar → earth
+   void → quarks → hadrons → nuclei → atoms → stars → galaxies → solar → earth
    → day1 … day6 → eden (dni stwarzania na tej samej planecie)
    Te same cząstki płynnie przechodzą z jednego układu w następny.
    ========================================================= */
@@ -230,59 +230,139 @@
   const WATER = [35, 105, 200];
   const GREEN = [60, 145, 70];
 
+  /* ---------- Materia we wczesnym wszechświecie ----------
+     96 cząstek = 16 nukleonów (po 3 kwarki), 16 gluonów, 14 elektronów, 18 fotonów.
+     Z 16 nukleonów powstaje 12 jąder wodoru i 1 jądro helu (2p + 2n),
+     czyli 75% / 25% masy; 12 + 2 = 14 elektronów daje obojętne atomy. */
+
+  const MATTER_BLOCK = 96;
+  const ATOMS_PER_BLOCK = 13; // 12 × wodór + 1 × hel
+  const GLUON_COLOR = [255, 170, 60];
+  const ELECTRON_COLOR = [95, 225, 255];
+  const PHOTON_COLOR = [255, 243, 196];
+
+  function matter(p) {
+    if (p.matter) return p.matter;
+    const block = Math.floor(p.i / MATTER_BLOCK);
+    const k = p.i % MATTER_BLOCK;
+    const atomOf = (n) => block * ATOMS_PER_BLOCK + (n < 12 ? n : 12);
+    let m;
+    if (k < 48) {
+      const n = Math.floor(k / 3);
+      m = { kind: "quark", n: block * 16 + n, slot: n, q: k % 3, atom: atomOf(n) };
+    } else if (k < 64) {
+      const n = k - 48;
+      m = { kind: "gluon", n: block * 16 + n, slot: n, q: n % 3, atom: atomOf(n) };
+    } else if (k < 78) {
+      const e = k - 64;
+      m = { kind: "electron", atom: atomOf(e), e: e === 13 ? 1 : 0 };
+    } else {
+      m = { kind: "photon" };
+    }
+    p.matter = m;
+    return m;
+  }
+
+  function paint(m, o) {
+    if (m.kind === "quark") { [o.r, o.g, o.b] = QUARK_COLORS[m.q]; o.s = 1.6; o.a = 0.9; }
+    else if (m.kind === "gluon") { [o.r, o.g, o.b] = GLUON_COLOR; o.s = 1.3; o.a = 0.85; }
+    else if (m.kind === "electron") { [o.r, o.g, o.b] = ELECTRON_COLOR; o.s = 1.3; o.a = 0.9; }
+    else { [o.r, o.g, o.b] = PHOTON_COLOR; o.s = 1.1; o.a = 0.6; }
+  }
+
+  // Wolny elektron lub foton: drży, bo ciągle się zderza (światło nie ucieka daleko)
+  function freeParticle(p, t, v, o) {
+    o.x = (p.r1 * 2 - 1) * v.ax + Math.sin(t * 5 + p.r3 * 60) * 0.02;
+    o.y = (p.r2 * 2 - 1) * v.ay + Math.cos(t * 4.4 + p.r4 * 60) * 0.02;
+  }
+
+  const isHelium = (atom) => atom % ATOMS_PER_BLOCK === 12;
+  const atomRadius = (atom) => (isHelium(atom) ? 0.03 : 0.036);
+  const atomCenter = (atom, v) => ({
+    x: (hash(atom, 4) * 2 - 1) * v.ax,
+    y: (hash(atom, 5) * 2 - 1) * v.ay,
+  });
+
+  // Kwarki zlewają się w jeden nukleon: proton ciepły, neutron szaroniebieski
+  function nucleus(p, m, v, o) {
+    const c = atomCenter(m.atom, v);
+    let dx = 0, dy = 0, neutron = false;
+    if (m.slot >= 12) {
+      const k = m.slot - 12;
+      const gap = Math.max(0.0048, 2.1 * v.px); // na telefonie nukleony nie zlewają się w jeden punkt
+      dx = (k % 2 ? 1 : -1) * gap;
+      dy = (k < 2 ? 1 : -1) * gap;
+      neutron = k === 1 || k === 2;
+    }
+    o.x = c.x + dx;
+    o.y = c.y + dy;
+    [o.r, o.g, o.b] = neutron ? [120, 135, 165] : [255, 130, 85];
+    o.s = m.kind === "quark" ? 3 : 1;
+    o.a = m.kind === "quark" ? 0.55 : 0.2;
+  }
+
   const STATES = {
     // Punkt światła — przed „wybuchem” stworzenia
     void(p, t, v, o) {
       const pulse = 1 + 0.25 * Math.sin(t * 2);
-      o.x = (p.r1 - 0.5) * 0.012 * pulse;
-      o.y = (p.r2 - 0.5) * 0.012 * pulse;
+      // Ten sam układ co w etapie quarks, tylko ściśnięty: przejście to rozszerzanie całości
+      o.x = (p.r1 * 2 - 1) * v.ax * 0.008 * pulse;
+      o.y = (p.r2 * 2 - 1) * v.ay * 0.008 * pulse;
       o.s = 1;
       o.r = 255; o.g = 245; o.b = 230;
       o.a = 0.6;
     },
 
-    // Gorąca „zupa” kwarków wypełniająca cały ekran
+    // Plazma: kwarki, gluony, elektrony i fotony — wszystko wolne i wymieszane
     quarks(p, t, v, o) {
-      o.x = (p.r1 * 2 - 1) * v.ax + Math.sin(t * 9 + p.r3 * 60) * 0.012;
-      o.y = (p.r2 * 2 - 1) * v.ay + Math.cos(t * 8 + p.r4 * 60) * 0.012;
-      o.s = 1.3;
-      [o.r, o.g, o.b] = QUARK_COLORS[p.i % 3];
-      o.a = 0.85;
+      const m = matter(p);
+      paint(m, o);
+      o.s *= 1.7; // gęsta, gorąca zupa — większe punkty
+      const j = m.kind === "photon" ? 0.03 : 0.012;
+      o.x = (p.r1 * 2 - 1) * v.ax + Math.sin(t * 9 + p.r3 * 60) * j;
+      o.y = (p.r2 * 2 - 1) * v.ay + Math.cos(t * 8 + p.r4 * 60) * j;
     },
 
-    // Trójki kwarków = protony i neutrony
+    // Kwarki spojone gluonami po trzy; elektrony i światło nadal wolne
     hadrons(p, t, v, o) {
-      const g = Math.floor(p.i / 3);
-      const k = p.i % 3;
-      const ang = k * (TAU / 3) + t * 3 + hash(g, 9) * TAU;
-      o.x = (hash(g, 7) * 2 - 1) * v.ax + Math.cos(ang) * 0.009;
-      o.y = (hash(g, 8) * 2 - 1) * v.ay + Math.sin(ang) * 0.009;
-      o.s = 1.4;
-      [o.r, o.g, o.b] = QUARK_COLORS[k];
-      o.a = 0.9;
+      const m = matter(p);
+      paint(m, o);
+      if (m.kind === "quark" || m.kind === "gluon") {
+        const ang = m.q * (TAU / 3) + t * 3 + hash(m.n, 9) * TAU;
+        const rad = m.kind === "quark" ? 0.011 : 0.004;
+        o.x = (hash(m.n, 7) * 2 - 1) * v.ax + Math.cos(ang) * rad;
+        o.y = (hash(m.n, 8) * 2 - 1) * v.ay + Math.sin(ang) * rad;
+        o.s = m.kind === "quark" ? 1.7 : 1;
+      } else freeParticle(p, t, v, o);
     },
 
-    // Jądro + krążące elektrony
+    // Jądra: pojedyncze protony (wodór) i czwórki 2p + 2n (hel)
+    nuclei(p, t, v, o) {
+      const m = matter(p);
+      paint(m, o);
+      if (m.kind === "quark" || m.kind === "gluon") nucleus(p, m, v, o);
+      else freeParticle(p, t, v, o);
+    },
+
+    // Atomy: wodór ma 1 elektron, hel 2. Światło biegnie już prosto przed siebie
     atoms(p, t, v, o) {
-      const a = Math.floor(p.i / 8);
-      const k = p.i % 8;
-      const cx = (hash(a, 4) * 2 - 1) * v.ax;
-      const cy = (hash(a, 5) * 2 - 1) * v.ay;
-      if (k < 2) {
-        o.x = cx + (k ? 0.004 : -0.004);
-        o.y = cy;
-        o.s = 1.7;
-        o.r = 255; o.g = 190; o.b = 140;
-        o.a = 0.95;
+      const m = matter(p);
+      paint(m, o);
+      if (m.kind === "quark" || m.kind === "gluon") {
+        nucleus(p, m, v, o);
+      } else if (m.kind === "electron") {
+        const c = atomCenter(m.atom, v);
+        const rad = atomRadius(m.atom);
+        const ang = t * 2.4 + hash(m.atom, 6) * TAU + m.e * Math.PI;
+        o.x = c.x + Math.cos(ang) * rad;
+        o.y = c.y + Math.sin(ang) * rad;
+        o.s = 1.6;
       } else {
-        const rad = 0.022 + 0.009 * (k % 3);
-        const speed = (k % 2 ? 1 : -1) * (2 + k * 0.3);
-        const ang = t * speed + k * 1.1 + hash(a, 6) * TAU;
-        o.x = cx + Math.cos(ang) * rad;
-        o.y = cy + Math.sin(ang) * rad * 0.55;
-        o.s = 1;
-        o.r = 130; o.g = 200; o.b = 255;
-        o.a = 0.75;
+        const w = v.ax * 1.15;
+        const dist = (p.r1 + t * (0.1 + 0.02 * p.r4)) % 1;
+        o.x = (dist * 2 - 1) * w;
+        o.y = (p.r2 * 2 - 1) * v.ay + (dist - 0.5) * (p.r3 - 0.5) * 0.6;
+        o.a = 0.6 * Math.min(1, dist * 12, (1 - dist) * 12); // wygaszenie przy krawędzi
       }
     },
 
@@ -443,6 +523,43 @@
   }
 
   const DECOR = {
+    // Żar plazmy na całym ekranie
+    quarks(ctx, w, cx, cy, unit, view) {
+      ctx.fillStyle = `rgba(255,120,50,${0.13 * w})`;
+      ctx.fillRect(0, 0, view.ax * 2 * unit, view.ay * 2 * unit);
+    },
+    // Gluonowe wiązania między trzema kwarkami
+    hadrons(ctx, w, cx, cy, unit, view, count, t) {
+      ctx.strokeStyle = `rgba(255,170,60,${0.5 * w})`;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      const total = (count / MATTER_BLOCK) * 16;
+      for (let n = 0; n < total; n++) {
+        const x = cx + (hash(n, 7) * 2 - 1) * view.ax * unit;
+        const y = cy + (hash(n, 8) * 2 - 1) * view.ay * unit;
+        for (let q = 0; q <= 3; q++) {
+          const ang = q * (TAU / 3) + t * 3 + hash(n, 9) * TAU;
+          const px = x + Math.cos(ang) * 0.011 * unit;
+          const py = y + Math.sin(ang) * 0.011 * unit;
+          if (q) ctx.lineTo(px, py);
+          else ctx.moveTo(px, py);
+        }
+      }
+      ctx.stroke();
+    },
+    // Chmura elektronowa wokół jądra
+    atoms(ctx, w, cx, cy, unit, view, count) {
+      const total = (count / MATTER_BLOCK) * ATOMS_PER_BLOCK;
+      ctx.fillStyle = `rgba(95,200,255,${0.07 * w})`;
+      for (let a = 0; a < total; a++) {
+        const c = atomCenter(a, view);
+        for (const f of [1, 0.65]) {
+          ctx.beginPath();
+          ctx.arc(cx + c.x * unit, cy + c.y * unit, atomRadius(a) * f * unit, 0, TAU);
+          ctx.fill();
+        }
+      }
+    },
     void(ctx, w, cx, cy, unit) {
       const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, unit * 0.12);
       g.addColorStop(0, `rgba(255,245,225,${0.9 * w})`);
@@ -578,7 +695,7 @@
     const ctx = canvas.getContext("2d");
     const images = createImages(root, steps);
     const outroIndex = steps.findIndex((step) => step.dataset.outro === "true");
-    const count = window.innerWidth < 700 ? 1000 : 1800;
+    const count = MATTER_BLOCK * (window.innerWidth < 700 ? 11 : 19); // pełne bloki materii
     const particles = Array.from({ length: count }, (_, i) => ({
       i,
       r1: Math.random(), r2: Math.random(), r3: Math.random(),
@@ -617,7 +734,7 @@
       const fb = STATES[states[next]];
 
       const unit = Math.min(width, height) * 0.5;
-      const view = { ax: width / 2 / unit, ay: height / 2 / unit };
+      const view = { ax: width / 2 / unit, ay: height / 2 / unit, px: 1 / unit };
       const cx = width / 2, cy = height / 2;
 
       // Obrazy (np. od 4. dnia) przenikają się z animacją i ze sobą nawzajem
@@ -654,7 +771,7 @@
         const w = clamp(1 - Math.abs(current - k));
         if (w > 0.01 && DECOR[name]) {
           if (name === "earth") ctx.globalCompositeOperation = "source-over";
-          DECOR[name](ctx, w, cx, cy, unit, view);
+          DECOR[name](ctx, w, cx, cy, unit, view, count, time);
           ctx.globalCompositeOperation = "lighter";
         }
       });
