@@ -70,6 +70,7 @@ Wydarzenie w `data/events.json`:
 - [x] Eden przechodzi w rozmyte tło epoki przed potopem
 - [x] Bunt w Edenie, Kain i Abel, wykres „Ludzkości przybywa”
 - [x] Przyklejony licznik roku i panel „Kto wtedy żył?” (Adam–Abraham)
+- [x] Okres sędziów: Otniel, Ehud, Debora, Gedeon, Rut, Jefte, Samson, Samuel
 - [ ] Minimapa w prawdziwej skali
 - [x] Oś aż do dziś: królowie, niewola, Jezus, odstępstwo, współcześni Świadkowie Jehowy (dane z raportu 2025 — aktualizować co rok)
 - [ ] Sekcja „Czy Ewangelie są wiarygodne?”: Ewangelie jako starożytne biografie, Jezus u Tacyta i Józefa Flawiusza, znaleziska archeologiczne (inskrypcja Piłata, ossuarium Kajfasza, sadzawki Siloam i Betesda), „kryterium kłopotliwości”, uczciwie także argumenty sceptyków; 5 języków

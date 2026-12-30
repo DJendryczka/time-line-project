@@ -678,6 +678,20 @@
       "sv": "Joel",
       "de": "Joe",
       "es": "Joe"
+    },
+    "jdg": {
+      "pl": "Sdz",
+      "en": "Jg",
+      "sv": "Dom",
+      "de": "Ri",
+      "es": "Jue"
+    },
+    "rut": {
+      "pl": "Rt",
+      "en": "Ru",
+      "sv": "Rut",
+      "de": "Ru",
+      "es": "Rut"
     }
   },
   "adamYears": {

@@ -1428,7 +1428,7 @@
     {
       "id": "narod-izraela",
       "start": -1513,
-      "end": -1117,
+      "end": -1450,
       "color": "#1c1020",
       "accent": "#d7a0d6",
       "title": {
@@ -1439,18 +1439,18 @@
         "es": "Una nación bajo la Ley"
       },
       "subtitle": {
-        "pl": "Od wyjścia z Egiptu do pierwszego króla",
-        "en": "From the Exodus to the first king",
-        "sv": "Från uttåget till den förste kungen",
-        "de": "Vom Auszug bis zum ersten König",
-        "es": "Del éxodo al primer rey"
+        "pl": "Od wyjścia z Egiptu do Ziemi Obiecanej",
+        "en": "From the Exodus to the Promised Land",
+        "sv": "Från uttåget till det utlovade landet",
+        "de": "Vom Auszug bis ins Verheißene Land",
+        "es": "Del éxodo a la Tierra Prometida"
       },
       "summary": {
-        "pl": "Jehowa wyprowadza Izraela z Egiptu i zawiera z nim przymierze Prawa. Po 40 latach na pustkowiu naród wchodzi do Kanaanu, a potem rządzą nim sędziowie.",
-        "en": "Jehovah leads Israel out of Egypt and makes the Law covenant with them. After 40 years in the wilderness, the nation enters Canaan, and then judges rule it.",
-        "sv": "Jehova för Israel ut ur Egypten och ingår lagförbundet med folket. Efter 40 år i öknen går folket in i Kanaan, och sedan styrs det av domare.",
-        "de": "Jehova führt Israel aus Ägypten und schließt mit ihm den Gesetzesbund. Nach 40 Jahren in der Wildnis zieht das Volk in Kanaan ein; danach regieren Richter.",
-        "es": "Jehová saca a Israel de Egipto y hace con él el pacto de la Ley. Tras 40 años en el desierto, la nación entra en Canaán y después la gobiernan jueces."
+        "pl": "Jehowa wyprowadza Izraela z Egiptu i zawiera z nim przymierze Prawa. Po 40 latach na pustkowiu naród wchodzi do Kanaanu i dzieli ziemię między plemiona.",
+        "en": "Jehovah leads Israel out of Egypt and makes the Law covenant with them. After 40 years in the wilderness, the nation enters Canaan and divides the land among the tribes.",
+        "sv": "Jehova för Israel ut ur Egypten och ingår lagförbundet med folket. Efter 40 år i öknen går folket in i Kanaan och fördelar landet mellan stammarna.",
+        "de": "Jehova führt Israel aus Ägypten und schließt mit ihm den Gesetzesbund. Nach 40 Jahren in der Wildnis zieht das Volk in Kanaan ein und verteilt das Land unter die Stämme.",
+        "es": "Jehová saca a Israel de Egipto y hace con él el pacto de la Ley. Tras 40 años en el desierto, la nación entra en Canaán y reparte la tierra entre las tribus."
       },
       "events": [
         {
@@ -1557,7 +1557,284 @@
             "es": "Tras las principales conquistas, Caleb recibe Hebrón y las tribus su porción."
           }
         }
-      ]
+      ],
+      "rangeLabel": {
+        "pl": "1513 – ok. 1450 p.n.e.",
+        "en": "1513 – c. 1450 B.C.E.",
+        "sv": "1513 – omkr. 1450 f.v.t.",
+        "de": "1513 – um 1450 v. u. Z.",
+        "es": "1513 – h. 1450 a. E.C."
+      },
+      "approxDuration": true
+    },
+    {
+      "id": "sedziowie",
+      "start": -1450,
+      "end": -1117,
+      "color": "#171a0e",
+      "accent": "#ccd27c",
+      "rangeLabel": {
+        "pl": "ok. 1450 – 1117 p.n.e.",
+        "en": "c. 1450 – 1117 B.C.E.",
+        "sv": "omkr. 1450 – 1117 f.v.t.",
+        "de": "um 1450 – 1117 v. u. Z.",
+        "es": "h. 1450 – 1117 a. E.C."
+      },
+      "title": {
+        "pl": "Okres sędziów",
+        "en": "The time of the judges",
+        "sv": "Domartiden",
+        "de": "Die Zeit der Richter",
+        "es": "La época de los jueces"
+      },
+      "subtitle": {
+        "pl": "Od śmierci Jozuego do pierwszego króla",
+        "en": "From Joshua’s death to the first king",
+        "sv": "Från Josuas död till den förste kungen",
+        "de": "Von Josuas Tod bis zum ersten König",
+        "es": "De la muerte de Josué al primer rey"
+      },
+      "summary": {
+        "pl": "Naród raz po raz odchodzi od Jehowy, popada pod ucisk wrogów i woła o pomoc, a Bóg powołuje sędziów, którzy go wybawiają. Biblia podaje kolejność sędziów, ale nie dokładne lata każdego z nich.",
+        "en": "Again and again the nation leaves Jehovah, is oppressed by enemies, and cries out for help, and God raises up judges to save it. The Bible gives the order of the judges but not the exact years of each one.",
+        "sv": "Gång på gång överger folket Jehova, förtrycks av fiender och ropar på hjälp, och Gud låter domare träda fram som räddar det. Bibeln anger domarnas ordning men inte exakta år för var och en.",
+        "de": "Immer wieder verlässt das Volk Jehova, wird von Feinden unterdrückt und ruft um Hilfe, und Gott beruft Richter, die es befreien. Die Bibel nennt die Reihenfolge der Richter, aber nicht die genauen Jahre jedes einzelnen.",
+        "es": "Una y otra vez la nación abandona a Jehová, es oprimida por enemigos y clama por ayuda, y Dios levanta jueces que la salvan. La Biblia da el orden de los jueces, pero no los años exactos de cada uno."
+      },
+      "events": [
+        {
+          "year": -1450,
+          "dateLabel": {
+            "pl": "Czas sędziów, rok nieznany",
+            "en": "Time of the judges, year unknown",
+            "sv": "Domartiden, okänt år",
+            "de": "Zeit der Richter, Jahr unbekannt",
+            "es": "Época de los jueces, año desconocido"
+          },
+          "refs": [
+            "jdg 2:7, 16",
+            "jdg 3:7-11"
+          ],
+          "title": {
+            "pl": "Otniel, pierwszy sędzia",
+            "en": "Othniel, the first judge",
+            "sv": "Otniel, den förste domaren",
+            "de": "Othniel, der erste Richter",
+            "es": "Otniel, el primer juez"
+          },
+          "description": {
+            "pl": "Po śmierci Jozuego i starszych naród zaczyna służyć innym bogom. Po 8 latach ucisku ze strony króla z Mezopotamii wybawia go Otniel z plemienia Judy. Nastaje 40 lat pokoju.",
+            "en": "After Joshua and the elders die, the nation begins serving other gods. After 8 years of oppression by a king from Mesopotamia, Othniel of the tribe of Judah saves it. There follow 40 years of peace.",
+            "sv": "När Josua och de äldste har dött börjar folket tjäna andra gudar. Efter 8 år av förtryck under en kung från Mesopotamien räddas det av Otniel från Juda stam. Därefter följer 40 år av fred.",
+            "de": "Nach dem Tod Josuas und der Ältesten beginnt das Volk, anderen Göttern zu dienen. Nach 8 Jahren Unterdrückung durch einen König aus Mesopotamien befreit es Othniel aus dem Stamm Juda. Es folgen 40 Jahre Frieden.",
+            "es": "Tras la muerte de Josué y los ancianos, la nación empieza a servir a otros dioses. Después de 8 años de opresión de un rey de Mesopotamia, la salva Otniel, de la tribu de Judá. Siguen 40 años de paz."
+          },
+          "qualifier": "approx"
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "Czas sędziów, rok nieznany",
+            "en": "Time of the judges, year unknown",
+            "sv": "Domartiden, okänt år",
+            "de": "Zeit der Richter, Jahr unbekannt",
+            "es": "Época de los jueces, año desconocido"
+          },
+          "refs": [
+            "jdg 3:12-31"
+          ],
+          "title": {
+            "pl": "Ehud i Szamgar",
+            "en": "Ehud and Shamgar",
+            "sv": "Ehud och Shamgar",
+            "de": "Ehud und Schamgar",
+            "es": "Ehúd y Samgar"
+          },
+          "description": {
+            "pl": "Moab uciska Izraela przez 18 lat. Leworęczny Ehud zabija króla Eglona i ziemia ma spokój przez 80 lat. Później Szamgar zabija 600 Filistynów ościeniem na bydło.",
+            "en": "Moab oppresses Israel for 18 years. Left-handed Ehud kills King Eglon, and the land has peace for 80 years. Later, Shamgar strikes down 600 Philistines with a cattle goad.",
+            "sv": "Moab förtrycker Israel i 18 år. Den vänsterhänte Ehud dödar kung Eglon, och landet har fred i 80 år. Senare slår Shamgar ihjäl 600 filistéer med en oxpik.",
+            "de": "Moab unterdrückt Israel 18 Jahre lang. Der Linkshänder Ehud tötet König Eglon, und das Land hat 80 Jahre Ruhe. Später erschlägt Schamgar 600 Philister mit einem Viehtreiberstab.",
+            "es": "Moab oprime a Israel durante 18 años. El zurdo Ehúd mata al rey Eglón, y el país tiene paz 80 años. Más tarde, Samgar mata a 600 filisteos con una aguijada."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "Czas sędziów, rok nieznany",
+            "en": "Time of the judges, year unknown",
+            "sv": "Domartiden, okänt år",
+            "de": "Zeit der Richter, Jahr unbekannt",
+            "es": "Época de los jueces, año desconocido"
+          },
+          "refs": [
+            "jdg 4:3-9",
+            "jdg 4:14-21",
+            "jdg 5:31"
+          ],
+          "title": {
+            "pl": "Debora i Barak",
+            "en": "Deborah and Barak",
+            "sv": "Debora och Barak",
+            "de": "Debora und Barak",
+            "es": "Débora y Barac"
+          },
+          "description": {
+            "pl": "Po 20 latach ucisku prorokini Debora wzywa Baraka do walki z wojskiem Sysery, które ma 900 rydwanów z żelaznymi kosami. Jehowa daje zwycięstwo, a Syserę zabija kobieta, Jael. Pokój trwa 40 lat.",
+            "en": "After 20 years of oppression, the prophetess Deborah calls Barak to fight Sisera’s army with its 900 chariots with iron scythes. Jehovah gives the victory, and a woman, Jael, kills Sisera. Peace lasts 40 years.",
+            "sv": "Efter 20 år av förtryck kallar profetissan Debora Barak till strid mot Siseras armé, som har 900 vagnar med järnliar. Jehova ger seger, och en kvinna, Jael, dödar Sisera. Freden varar i 40 år.",
+            "de": "Nach 20 Jahren Unterdrückung ruft die Prophetin Debora Barak zum Kampf gegen Siseras Heer mit 900 Streitwagen mit eisernen Sicheln. Jehova schenkt den Sieg, und eine Frau, Jael, tötet Sisera. 40 Jahre herrscht Frieden.",
+            "es": "Tras 20 años de opresión, la profetisa Débora llama a Barac a luchar contra el ejército de Sísara, que tiene 900 carros con hoces de hierro. Jehová da la victoria, y una mujer, Jael, mata a Sísara. La paz dura 40 años."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "Czas sędziów, rok nieznany",
+            "en": "Time of the judges, year unknown",
+            "sv": "Domartiden, okänt år",
+            "de": "Zeit der Richter, Jahr unbekannt",
+            "es": "Época de los jueces, año desconocido"
+          },
+          "refs": [
+            "jdg 6:1",
+            "jdg 7:7, 19-22",
+            "jdg 8:22, 23, 28"
+          ],
+          "title": {
+            "pl": "Gedeon i 300 mężczyzn",
+            "en": "Gideon and his 300 men",
+            "sv": "Gideon och de 300 männen",
+            "de": "Gideon und die 300 Männer",
+            "es": "Gedeón y los 300 hombres"
+          },
+          "description": {
+            "pl": "Midianici łupią kraj przez 7 lat. Jehowa zmniejsza wojsko Gedeona do 300 ludzi, żeby było jasne, kto daje zwycięstwo. Gedeon nie chce zostać królem i mówi, że panować będzie Jehowa. Pokój trwa 40 lat.",
+            "en": "The Midianites plunder the land for 7 years. Jehovah reduces Gideon’s army to 300 men so that it is clear who gives the victory. Gideon refuses to become king and says that Jehovah is the one who will rule. Peace lasts 40 years.",
+            "sv": "Midjaniterna plundrar landet i 7 år. Jehova minskar Gideons armé till 300 man så att det är tydligt vem som ger segern. Gideon vägrar att bli kung och säger att det är Jehova som ska regera. Freden varar i 40 år.",
+            "de": "Die Midianiter plündern das Land 7 Jahre lang. Jehova verkleinert Gideons Heer auf 300 Mann, damit klar ist, wer den Sieg gibt. Gideon will nicht König werden und sagt, dass Jehova herrschen wird. 40 Jahre herrscht Frieden.",
+            "es": "Los madianitas saquean el país durante 7 años. Jehová reduce el ejército de Gedeón a 300 hombres para que quede claro quién da la victoria. Gedeón rechaza ser rey y dice que será Jehová quien gobierne. La paz dura 40 años."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "Czas sędziów, rok nieznany",
+            "en": "Time of the judges, year unknown",
+            "sv": "Domartiden, okänt år",
+            "de": "Zeit der Richter, Jahr unbekannt",
+            "es": "Época de los jueces, año desconocido"
+          },
+          "refs": [
+            "rut 1:1, 16",
+            "rut 4:13-17",
+            "mat 1:5, 6"
+          ],
+          "title": {
+            "pl": "Rut i Noemi",
+            "en": "Ruth and Naomi",
+            "sv": "Rut och Noomi",
+            "de": "Ruth und Noomi",
+            "es": "Rut y Noemí"
+          },
+          "description": {
+            "pl": "Moabitka Rut nie opuszcza swojej teściowej Noemi i wybiera Jehowę jako swojego Boga. W Betlejem wychodzi za Boaza. Zostaje prababcią króla Dawida i jest w rodowodzie Jezusa. Biblia mówi tylko, że było to za czasów sędziów, więc miejsce na osi jest umowne.",
+            "en": "Ruth, a Moabite, stays with her mother-in-law, Naomi, and chooses Jehovah as her God. In Bethlehem she marries Boaz. She becomes King David’s great-grandmother and is in Jesus’ family line. The Bible says only that this was in the time of the judges, so its place on the timeline is approximate.",
+            "sv": "Moabitiskan Rut lämnar inte sin svärmor Noomi och väljer Jehova som sin Gud. I Betlehem gifter hon sig med Boas. Hon blir kung Davids farfars mor och finns med i Jesu släktlinje. Bibeln säger bara att det var under domartiden, så platsen på tidslinjen är ungefärlig.",
+            "de": "Die Moabiterin Ruth verlässt ihre Schwiegermutter Noomi nicht und wählt Jehova als ihren Gott. In Bethlehem heiratet sie Boas. Sie wird die Urgroßmutter König Davids und gehört zur Ahnenlinie Jesu. Die Bibel sagt nur, dass es zur Zeit der Richter war, daher ist der Platz auf der Zeitleiste ungefähr.",
+            "es": "Rut, una moabita, no abandona a su suegra Noemí y elige a Jehová como su Dios. En Belén se casa con Boaz. Llega a ser bisabuela del rey David y está en la línea familiar de Jesús. La Biblia solo dice que fue en tiempos de los jueces, así que su lugar en la cronología es aproximado."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "Czas sędziów, rok nieznany",
+            "en": "Time of the judges, year unknown",
+            "sv": "Domartiden, okänt år",
+            "de": "Zeit der Richter, Jahr unbekannt",
+            "es": "Época de los jueces, año desconocido"
+          },
+          "refs": [
+            "jdg 10:1-5",
+            "jdg 11:26",
+            "jdg 11:30-40",
+            "jdg 12:7"
+          ],
+          "title": {
+            "pl": "Jefte",
+            "en": "Jephthah",
+            "sv": "Jefta",
+            "de": "Jephtha",
+            "es": "Jefté"
+          },
+          "description": {
+            "pl": "Po Toli (23 lata) i Jairze (22 lata) Ammonici uciskają Izraela przez 18 lat. Jefte przypomina im, że Izrael mieszka w tej ziemi już od 300 lat, i z pomocą Jehowy zwycięża. Dotrzymuje złożonego ślubu, a jego córka służy odtąd w przybytku.",
+            "en": "After Tola (23 years) and Jair (22 years), the Ammonites oppress Israel for 18 years. Jephthah reminds them that Israel has lived in the land for 300 years and, with Jehovah’s help, wins. He keeps the vow he made, and his daughter serves at the tabernacle from then on.",
+            "sv": "Efter Tola (23 år) och Jair (22 år) förtrycker ammoniterna Israel i 18 år. Jefta påminner dem om att Israel har bott i landet i 300 år och segrar med Jehovas hjälp. Han håller sitt löfte, och hans dotter tjänar därefter vid tabernaklet.",
+            "de": "Nach Tola (23 Jahre) und Jair (22 Jahre) unterdrücken die Ammoniter Israel 18 Jahre lang. Jephtha erinnert sie daran, dass Israel seit 300 Jahren in dem Land wohnt, und siegt mit Jehovas Hilfe. Er hält sein Gelübde, und seine Tochter dient von da an an der Stiftshütte.",
+            "es": "Después de Tolá (23 años) y Jaír (22 años), los ammonitas oprimen a Israel durante 18 años. Jefté les recuerda que Israel lleva 300 años viviendo en esa tierra y, con la ayuda de Jehová, vence. Cumple el voto que hizo, y su hija sirve desde entonces en el tabernáculo."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "Czas sędziów, rok nieznany",
+            "en": "Time of the judges, year unknown",
+            "sv": "Domartiden, okänt år",
+            "de": "Zeit der Richter, Jahr unbekannt",
+            "es": "Época de los jueces, año desconocido"
+          },
+          "refs": [
+            "jdg 13:1, 5",
+            "jdg 15:20",
+            "jdg 16:17-30"
+          ],
+          "title": {
+            "pl": "Samson",
+            "en": "Samson",
+            "sv": "Simson",
+            "de": "Simson",
+            "es": "Sansón"
+          },
+          "description": {
+            "pl": "Filistyni panują nad Izraelem przez 40 lat. Samson, nazirejczyk od urodzenia, dzięki duchowi Jehowy ma ogromną siłę i sądzi Izraela przez 20 lat. Zdradzony przez Dalilę, oślepiony i uwięziony, burzy świątynię Dagona i ginie razem z wrogami.",
+            "en": "The Philistines dominate Israel for 40 years. Samson, a Nazirite from birth, has immense strength through Jehovah’s spirit and judges Israel for 20 years. Betrayed by Delilah, blinded, and imprisoned, he brings down Dagon’s temple and dies along with his enemies.",
+            "sv": "Filistéerna härskar över Israel i 40 år. Simson, nasir från födseln, har enorm styrka genom Jehovas ande och är domare i Israel i 20 år. Förrådd av Delila, blindad och fängslad river han Dagons tempel och dör tillsammans med sina fiender.",
+            "de": "Die Philister beherrschen Israel 40 Jahre lang. Simson, von Geburt an Nasiräer, hat durch Jehovas Geist gewaltige Kraft und richtet Israel 20 Jahre. Von Delila verraten, geblendet und eingekerkert, bringt er Dagons Tempel zum Einsturz und stirbt mit seinen Feinden.",
+            "es": "Los filisteos dominan a Israel durante 40 años. Sansón, nazareo desde su nacimiento, tiene una fuerza enorme gracias al espíritu de Jehová y juzga a Israel 20 años. Traicionado por Dalila, cegado y encarcelado, derriba el templo de Dagón y muere con sus enemigos."
+          }
+        },
+        {
+          "year": null,
+          "dateLabel": {
+            "pl": "Przed 1117 p.n.e.",
+            "en": "Before 1117 B.C.E.",
+            "sv": "Före 1117 f.v.t.",
+            "de": "Vor 1117 v. u. Z.",
+            "es": "Antes de 1117 a. E.C."
+          },
+          "refs": [
+            "1sa 1:20, 27, 28",
+            "1sa 3:19, 20",
+            "1sa 7:10-15"
+          ],
+          "title": {
+            "pl": "Samuel, prorok i sędzia",
+            "en": "Samuel, prophet and judge",
+            "sv": "Samuel, profet och domare",
+            "de": "Samuel, Prophet und Richter",
+            "es": "Samuel, profeta y juez"
+          },
+          "description": {
+            "pl": "Anna wymodliła sobie syna i oddaje go do służby w przybytku. Samuel zostaje prorokiem, a w Micpie, po jego modlitwie, Jehowa rozbija Filistynów. W starości Samuela lud domaga się króla i tak kończy się okres sędziów.",
+            "en": "Hannah prays for a son and gives him to serve at the tabernacle. Samuel becomes a prophet, and at Mizpah, after his prayer, Jehovah throws the Philistines into confusion and they are defeated. When Samuel is old, the people demand a king, and the time of the judges ends.",
+            "sv": "Hanna ber om en son och låter honom tjäna vid tabernaklet. Samuel blir profet, och i Mispa besegras filistéerna sedan Jehova har svarat på hans bön. När Samuel är gammal kräver folket en kung, och domartiden tar slut.",
+            "de": "Hanna betet um einen Sohn und gibt ihn zum Dienst an der Stiftshütte. Samuel wird Prophet, und in Mizpa werden die Philister besiegt, nachdem Jehova sein Gebet erhört hat. Als Samuel alt ist, verlangt das Volk einen König, und die Zeit der Richter endet.",
+            "es": "Ana le pide a Dios un hijo y lo entrega para servir en el tabernáculo. Samuel llega a ser profeta, y en Mizpá los filisteos son derrotados después de que Jehová responde a su oración. Cuando Samuel es anciano, el pueblo exige un rey, y termina la época de los jueces."
+          }
+        }
+      ],
+      "approxDuration": true
     },
     {
       "id": "krolestwo",

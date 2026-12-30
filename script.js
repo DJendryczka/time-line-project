@@ -335,7 +335,11 @@ function renderEra(era) {
   if (era.subtitle) header.append(el("p", "era__subtitle", tr(era.subtitle)));
   if (era.summary) header.append(el("p", "era__summary", tr(era.summary)));
   if (isDated(era.start) && isDated(era.end)) {
-    header.append(el("span", "era__duration", formatDuration(yearsBetween(era.start, era.end))));
+    const years = yearsBetween(era.start, era.end);
+    // Przybliżona granica epoki → zaokrąglenie do dziesiątek i „ok.”
+    header.append(el("span", "era__duration", era.approxDuration
+      ? `${tr(state.i18n.years.approx)} ${formatDuration(Math.round(years / 10) * 10)}`
+      : formatDuration(years)));
   }
 
   // Kolejność jak w pliku danych (wydarzeń bez dat nie da się sortować)

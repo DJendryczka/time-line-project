@@ -994,7 +994,7 @@ a { color: inherit; }
     content: "";
     position: absolute;
     z-index: -1;
-    top: 2.2rem;
+    top: 1.35rem;
     bottom: -0.8rem;
     left: 50%;
     width: min(44rem, 100%);
