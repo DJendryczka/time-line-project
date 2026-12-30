@@ -17,6 +17,7 @@ Dane są wczytywane przez `fetch`, dlatego strona musi działać przez lokalny s
 index.html          intro z paralaksą, przełącznik języka, kontener osi
 style.css           zmienne, fonty, responsywność, wygląd osi
 lifespans.js        panel „Kto wtedy żył?” (paski życia Adam–Abraham, licznik roku)
+minimap.js          minimapa przy prawej krawędzi (epoki w prawdziwej skali lat)
 population.js       widżet „Ludzkości przybywa” (wykres + suwaki)
 cosmos.js           animacja kosmosu (cząstki na canvas) sterowana przewijaniem
 script.js           wczytuje dane, renderuje oś, języki, paralaksa, kolory epok
@@ -73,7 +74,7 @@ Wydarzenie w `data/events.json`:
 - [x] Przyklejony licznik roku i panel „Kto wtedy żył?” (Adam–Abraham)
 - [x] Okres sędziów: Otniel, Ehud, Debora, Gedeon, Rut, Jefte, Samson, Samuel
 - [x] Karta „Dzisiaj”: bieżąca data i liczba lat od stworzenia Adama
-- [ ] Minimapa w prawdziwej skali
+- [x] Minimapa w prawdziwej skali: epoki proporcjonalne do liczby lat, znacznik z rokiem, kliknięcie przenosi do epoki; Stwarzanie i Przyszłość jako rozmyte końce poza skalą
 - [x] Oś aż do dziś: królowie, niewola, Jezus, odstępstwo, współcześni Świadkowie Jehowy (dane z raportu 2025 — aktualizować co rok)
 - [ ] Sekcja „Czy Ewangelie są wiarygodne?”: Ewangelie jako starożytne biografie, Jezus u Tacyta i Józefa Flawiusza, znaleziska archeologiczne (inskrypcja Piłata, ossuarium Kajfasza, sadzawki Siloam i Betesda), „kryterium kłopotliwości”, uczciwie także argumenty sceptyków; 5 języków
 - [x] „Spełnione proroctwo”: przy wydarzeniach z życia Jezusa przycisk pokazujący werset z Pism Hebrajsko-Aramejskich i rok jego zapisania (np. Mi 5:2, Dn 9:25, Iz 53, Ps 22:18, Ps 34:20, Za 11:12, 13, Za 12:10); 5 języków

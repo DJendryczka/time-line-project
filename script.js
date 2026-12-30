@@ -624,6 +624,7 @@ function mountTimeline({ animate = true } = {}) {
     ui, tr, formatYear, formatDuration,
     adamYears: (year) => tr(state.i18n.adamYears.year).replace("{n}", sinceAdam(year)),
   });
+  window.Minimap?.mount(container, { eras: state.data.eras, ui, tr, formatYear, scrollTo: scrollToStop });
 }
 
 /* ---------- Paralaksa intro ---------- */

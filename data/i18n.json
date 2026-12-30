@@ -401,6 +401,13 @@
         "one": "año desde la creación de Adán",
         "other": "años desde la creación de Adán"
       }
+    },
+    "minimapLabel": {
+      "pl": "Minimapa: cała historia w prawdziwej skali",
+      "en": "Minimap: all of history to scale",
+      "sv": "Minikarta: hela historien i rätt skala",
+      "de": "Minikarte: die ganze Geschichte maßstabsgetreu",
+      "es": "Minimapa: toda la historia a escala real"
     }
   },
   "years": {

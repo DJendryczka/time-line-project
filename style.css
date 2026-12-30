@@ -819,6 +819,16 @@ a { color: inherit; }
   color: var(--text-muted);
 }
 
+/* Telefon: ciaśniejsza tabela, żeby nie rozpychała strony */
+@media (max-width: 480px) {
+  .pop__gens { font-size: 0.72rem; }
+  .pop__gens th,
+  .pop__gens td { padding-inline: 0.15rem; }
+  .pop__gens th { font-size: 0.56rem; }
+  .pop__gens td:not(:first-child) { white-space: nowrap; }
+  .pop__family { padding-inline: 0.6rem !important; }
+}
+
 .pop__gens td:nth-child(2) { color: #9cc7ff; }
 .pop__gens td:nth-child(3) { color: #f4a9c8; }
 .pop__gens td:nth-child(4) { color: var(--accent); font-weight: 600; }
@@ -937,8 +947,8 @@ a { color: inherit; }
 .cosmos__note {
   position: absolute;
   z-index: 1;
-  right: 1.25rem;
-  bottom: 12vh;
+  right: 1.75rem;               /* miejsce na minimapę */
+  bottom: 4vh;
   font-size: 0.7rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -1252,6 +1262,171 @@ a { color: inherit; }
     bottom: auto;
     transform: translateY(-50%);
   }
+}
+
+/* =========================================================
+   4c. MINIMAPA W PRAWDZIWEJ SKALI
+   Prawa krawędź. Szeroki ekran: podziałka i rok widoczne stale.
+   Węższy: cienki pasek, a rok pojawia się tylko podczas przewijania.
+   ========================================================= */
+.minimap {
+  --bar: 4px;
+  --cap: 1.6rem;
+  position: fixed;
+  top: 50%;
+  right: 6px;
+  z-index: 9;
+  display: flex;
+  flex-direction: column;
+  width: var(--bar);
+  height: min(100vh - 9rem, 46rem);
+  height: min(100svh - 9rem, 46rem);
+  transform: translateY(calc(-50% + 1rem));
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease, visibility 0.5s;
+}
+
+.minimap.is-visible { opacity: 1; visibility: visible; }
+
+.minimap__scale {
+  position: relative;
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.minimap__era {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--era);
+  box-shadow: inset 0 1px 0 rgba(8, 8, 16, 0.7);
+  opacity: 0.55;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+/* Szersze pole trafienia niż sam pasek */
+.minimap__era::before {
+  content: "";
+  position: absolute;
+  inset: 0 -6px 0 -8px;
+}
+
+.minimap__era:hover,
+.minimap__era:focus-visible,
+.minimap__era[aria-current] { opacity: 1; }
+
+.minimap__era:focus-visible { outline-offset: 2px; z-index: 1; }
+
+/* Epoki bez dat: rozmyte końce, poza skalą */
+.minimap__cap {
+  position: relative;
+  flex: none;
+  height: var(--cap);
+  box-shadow: none;
+}
+
+.minimap__cap--before { margin-bottom: 3px; background: linear-gradient(to top, var(--era), transparent); }
+.minimap__cap--after  { margin-top: 3px; background: linear-gradient(to bottom, var(--era), transparent); }
+
+.minimap__marker {
+  position: absolute;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: #0b0b14;
+  box-shadow: 0 0 10px var(--accent);
+  pointer-events: none;
+}
+
+.minimap__year,
+.minimap__tip {
+  position: absolute;
+  right: calc(100% + 8px);
+  transform: translateY(-50%);
+  border: 1px solid var(--card-border);
+  background: rgba(8, 8, 16, 0.92);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.minimap__year {
+  top: 50%;
+  padding: 0.28rem 0.55rem;
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.minimap.is-moving .minimap__year { opacity: 1; }
+
+.minimap__tip {
+  right: calc(100% + 14px);
+  display: grid;
+  gap: 0.15rem;
+  max-width: calc(100vw - 4rem);
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.minimap__tip span { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+.minimap.has-tip .minimap__tip { opacity: 1; }
+.minimap.has-tip .minimap__year { opacity: 0; }
+
+.minimap__tick { display: none; }
+
+@media (min-width: 860px) {
+  .minimap { --bar: 7px; right: 4px; --cap: 2rem; }
+  .minimap__marker { width: 16px; height: 16px; margin: -8px 0 0 -8px; }
+}
+
+@media (min-width: 1360px) {
+  .minimap { --bar: 10px; right: 18px; }
+  .minimap__year { opacity: 1; font-size: 0.8rem; }
+
+  .minimap__tick {
+    display: block;
+    position: absolute;
+    right: calc(100% + 12px);
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 0.66rem;
+    line-height: 1;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    pointer-events: none;
+  }
+
+  .minimap__tick::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: calc(100% + 3px);
+    width: 6px;
+    height: 1px;
+    background: var(--text-muted);
+  }
+
+  .minimap.has-tip .minimap__tick { opacity: 0.15; }
+
+  /* Przy otwartym panelu „Kto wtedy żył?” oś zostawia miejsce na podziałkę */
+  body.lifespans-docked .timeline { width: min(var(--content-width), 100vw - 27rem); }
 }
 
 /* =========================================================

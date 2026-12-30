@@ -53,7 +53,9 @@
       if (a.y > mid) {
         if (a === prev) return prev.year;
         const f = Math.min(1, Math.max(0, (mid - prev.y) / (a.y - prev.y)));
-        return Math.round(prev.year + (a.year - prev.year) * f);
+        // Liczymy bez roku 0 i wracamy do zwykłego zapisu (0 → 1 p.n.e.)
+        const astro = Math.round(toAstro(prev.year) + diff(prev.year, a.year) * f);
+        return astro <= 0 ? astro - 1 : astro;
       }
       prev = a;
     }
