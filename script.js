@@ -135,12 +135,69 @@ function renderEvent(event, prev) {
     li.style.setProperty("--gap", gapForYears(yearsBetween(eventYear(prev), eventYear(event))));
   }
 
-  const card = buildCard(event, "event__card");
+  const card = event.widget === "today" ? buildTodayCard(event) : buildCard(event, "event__card");
   if (event.widget === "population" && window.PopulationWidget) {
     card.append(window.PopulationWidget.create(event, { ui, tr, lang: state.lang, formatYear, formatDuration, i18n: state.i18n }));
   }
   li.append(card);
   return li;
+}
+
+/* ---------- Karta „Dzisiaj” ----------
+   Dzisiejsza data z urządzenia czytelnika i liczba dni od stworzenia Adama.
+   Dzień stworzenia nie jest znany: przyjęto 1 października 4026 p.n.e. */
+const DAY_MS = 86400000;
+const ADAM_DAY = { month: 9, day: 1 }; // miesiące w JS liczą się od 0: 9 = październik
+
+function daysSinceAdam(now = new Date()) {
+  // Północ UTC po obu stronach, żeby zmiana czasu nie przesuwała wyniku
+  const start = new Date(Date.UTC(2000, ADAM_DAY.month, ADAM_DAY.day));
+  start.setUTCFullYear(toAstro(ADAM_YEAR));
+  return Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - start) / DAY_MS);
+}
+
+function buildTodayCard(event) {
+  const card = el("article", "event__card today");
+  card.append(
+    el("p", "event__year", ui("todayLabel")),
+    el("h3", "event__title", tr(event.title)),
+    el("p", "today__date"),
+    el("p", "event__am today__am"),
+    el("p", "today__days"),
+    el("p", "today__label"),
+    el("p", "today__note", ui("todayNote"))
+  );
+  fillToday(card);
+  return card;
+}
+
+function fillToday(card) {
+  const now = new Date();
+  const days = daysSinceAdam(now);
+  const forms = ui("todayDays");
+  card.dataset.day = now.toDateString();
+  card.querySelector(".today__date").textContent = new Intl.DateTimeFormat(state.lang, {
+    weekday: "long", day: "numeric", month: "long", year: "numeric",
+  }).format(now);
+  card.querySelector(".today__am").textContent = formatAdamYears({ year: now.getFullYear() });
+  card.querySelector(".today__days").textContent = new Intl.NumberFormat(state.lang).format(days);
+  card.querySelector(".today__label").textContent = forms[new Intl.PluralRules(state.lang).select(days)] ?? forms.other;
+}
+
+// Strona otwarta przez północ: sama przechodzi na nowy dzień
+setInterval(() => {
+  const card = document.querySelector(".today");
+  if (card && card.dataset.day !== new Date().toDateString()) fillToday(card);
+}, 60000);
+
+// "today" w danych (rok wydarzenia, koniec epoki) → bieżący rok
+function resolveToday(data) {
+  const year = new Date().getFullYear();
+  data.eras.forEach((era) => {
+    if (era.end === "today") era.end = year;
+    (era.events ?? []).forEach((event) => { if (event.year === "today") event.year = year; });
+  });
+  return data;
 }
 
 // Karta wydarzenia: rok, tytuł, opis, wersety
@@ -645,7 +702,7 @@ async function init() {
       fetchJson(LIFESPANS_URL).catch(() => null), // panel „Kto wtedy żył?” jest opcjonalny
     ]);
     state.i18n = i18n;
-    state.data = data;
+    state.data = resolveToday(data);
     state.lifespans = lifespans;
     state.lang = detectLanguage(Object.keys(i18n.languages));
 

@@ -54,6 +54,7 @@ Wydarzenie w `data/events.json`:
 - **Epoka bez dat:** `"start": null, "end": null`. Własny napis zamiast „Czas nieokreślony”: `"rangeLabel"` w epoce i `"dateLabel"` w wydarzeniu (np. „W przyszłości”).
 - **`"thread": {"id": "gen315", "step": 3, "note": {…}, "refs": […]}`** dodaje do karty złotą ramkę nitki proroctwa z numerem kroku i przyciskami do poprzedniego/następnego kroku.
 - **`"prophecies": [{"ref": "mic 5:2", "written": {"year": -717, "qualifier": "before"}, "text": {…}}]`** dodaje rozwijaną listę „Spełnione proroctwa” z datą zapisania i liczbą lat przed wydarzeniem.
+- **`"today"`** jako `year` wydarzenia albo `end` epoki to bieżący rok. `"widget": "today"` pokazuje dzisiejszą datę i liczbę dni od Adama (liczone od 1 października 4026 p.n.e., stała `ADAM_DAY` w `script.js`).
 - **Scena kosmosu:** kolejne wydarzenia z `"scene": "cosmos"` tworzą jedną animowaną scenę. `sceneState` i `stages[].state` wybierają etap animacji: `void`, `quarks`, `hadrons`, `nuclei`, `atoms`, `stars`, `galaxies`, `solar`, `earth`, `day1`–`day6`, `eden`.
 - **`"image": "images/creation/day4"`** w wydarzeniu sceny: w tym miejscu zamiast animacji pojawia się obraz. Rozszerzenie można pominąć, wtedy strona próbuje .webp, .jpg i .png.
 - Wydarzenia wyświetlają się w kolejności z pliku. Odstęp między datowanymi wydarzeniami rośnie z liczbą lat.
@@ -71,6 +72,7 @@ Wydarzenie w `data/events.json`:
 - [x] Bunt w Edenie, Kain i Abel, wykres „Ludzkości przybywa”
 - [x] Przyklejony licznik roku i panel „Kto wtedy żył?” (Adam–Abraham)
 - [x] Okres sędziów: Otniel, Ehud, Debora, Gedeon, Rut, Jefte, Samson, Samuel
+- [x] Karta „Dzisiaj”: bieżąca data i liczba dni od stworzenia Adama
 - [ ] Minimapa w prawdziwej skali
 - [x] Oś aż do dziś: królowie, niewola, Jezus, odstępstwo, współcześni Świadkowie Jehowy (dane z raportu 2025 — aktualizować co rok)
 - [ ] Sekcja „Czy Ewangelie są wiarygodne?”: Ewangelie jako starożytne biografie, Jezus u Tacyta i Józefa Flawiusza, znaleziska archeologiczne (inskrypcja Piłata, ossuarium Kajfasza, sadzawki Siloam i Betesda), „kryterium kłopotliwości”, uczciwie także argumenty sceptyków; 5 języków

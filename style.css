@@ -627,6 +627,42 @@ a { color: inherit; }
 }
 
 /* ---------- Szeroka karta (np. wykres) ---------- */
+/* ---------- Karta „Dzisiaj” ---------- */
+.event--wide .today {
+  max-width: 34rem;
+  padding-block: 1.6rem 1.3rem;
+  text-align: center !important;
+  border-color: var(--accent);
+}
+
+.today .event__title { font-size: var(--fs-base); font-weight: 500; color: var(--text-muted); }
+
+.today__date {
+  font-size: var(--fs-lg);
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.today__date::first-letter { text-transform: uppercase; }
+
+.today__days {
+  margin-top: 1.1rem;
+  font-size: clamp(2.4rem, 1.8rem + 3vw, 3.8rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+.today__note {
+  max-width: 28rem;
+  margin: 1rem auto 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
 .event--wide .event__card { max-width: 46rem; }
 
 /* Karta z wykresem ludzkości: pełna szerokość osi, na komputerze dwie kolumny */

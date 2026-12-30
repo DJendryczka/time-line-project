@@ -2817,7 +2817,7 @@
     {
       "id": "swiadkowie",
       "start": 1870,
-      "end": 2026,
+      "end": "today",
       "color": "#0e1a2b",
       "accent": "#7fb0ff",
       "title": {
@@ -3263,6 +3263,17 @@
             "sv": "Rapporten för tjänsteåret 2025: 9 205 326 Jehovas vittnen i 241 länder, 119 652 församlingar och 20 635 015 vid åminnelsen av Kristi död.",
             "de": "Bericht für das Dienstjahr 2025: 9 205 326 Zeugen Jehovas in 241 Ländern, 119 652 Versammlungen und 20 635 015 Anwesende beim Gedächtnismahl.",
             "es": "Informe del año de servicio 2025: 9.205.326 testigos de Jehová en 241 países, 119.652 congregaciones y 20.635.015 asistentes a la Conmemoración de la muerte de Cristo."
+          }
+        },
+        {
+          "year": "today",
+          "widget": "today",
+          "title": {
+            "pl": "Jesteś tutaj",
+            "en": "You are here",
+            "sv": "Du är här",
+            "de": "Du bist hier",
+            "es": "Estás aquí"
           }
         }
       ]
