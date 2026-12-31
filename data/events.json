@@ -591,9 +591,11 @@
           "year": -4026,
           "qualifier": "after",
           "refs": [
-            "gen 3:6",
-            "gen 3:15",
-            "gen 3:23, 24"
+            "gen 2:17",
+            "gen 3:4-6",
+            "gen 3:19",
+            "gen 3:23, 24",
+            "rom 5:12"
           ],
           "title": {
             "pl": "Bunt w Edenie",
@@ -603,24 +605,25 @@
             "es": "Rebelión en Edén"
           },
           "description": {
-            "pl": "Ewa, a potem Adam, łamią jedyny zakaz Boga. Zostają wypędzeni z ogrodu, ale Jehowa od razu zapowiada „potomstwo”, które naprawi skutki buntu.",
-            "en": "Eve, and then Adam, break God’s only prohibition. They are driven out of the garden, but Jehovah immediately foretells an “offspring” who will undo the damage.",
-            "sv": "Eva och sedan Adam bryter Guds enda förbud. De drivs ut ur trädgården, men Jehova förutsäger genast en ”avkomma” som ska reparera skadan.",
-            "de": "Eva und dann Adam übertreten Gottes einziges Verbot. Sie werden aus dem Garten vertrieben, doch Jehova kündigt sofort einen „Nachkommen“ an, der den Schaden beheben wird.",
-            "es": "Eva, y después Adán, desobedecen la única prohibición de Dios. Son expulsados del jardín, pero Jehová anuncia enseguida una «descendencia» que reparará el daño."
+            "pl": "Jehowa ostrzegł, że złamanie jedynego zakazu oznacza śmierć. Wąż twierdzi, że nie umrą. Ewa, a potem Adam, jedzą owoc. Zapada wyrok: wrócą do prochu. Zostają wypędzeni z ogrodu, a grzech i śmierć przechodzą na wszystkich ludzi.",
+            "en": "Jehovah had warned that breaking his only prohibition would mean death. The serpent claims they will not die. Eve, and then Adam, eat the fruit. The sentence: they will return to dust. They are driven out of the garden, and sin and death spread to all people.",
+            "sv": "Jehova hade varnat för att den som bröt hans enda förbud skulle dö. Ormen påstår att de inte ska dö. Eva och sedan Adam äter av frukten. Domen faller: de ska bli stoft igen. De drivs ut ur trädgården, och synden och döden sprids till alla människor.",
+            "de": "Jehova hatte gewarnt, dass die Übertretung seines einzigen Verbots den Tod bedeutet. Die Schlange behauptet, sie würden nicht sterben. Eva und dann Adam essen die Frucht. Das Urteil: Sie werden wieder zu Staub. Sie werden aus dem Garten vertrieben, und Sünde und Tod gehen auf alle Menschen über.",
+            "es": "Jehová había advertido que desobedecer su única prohibición significaría la muerte. La serpiente afirma que no morirán. Eva, y después Adán, comen del fruto. La sentencia: volverán al polvo. Son expulsados del jardín, y el pecado y la muerte se extienden a toda la humanidad."
           },
           "thread": {
             "id": "gen315",
             "step": 1,
             "note": {
-              "pl": "Obietnica: „potomstwo” kobiety zmiażdży głowę węża, a wąż zrani je w piętę. Od tej chwili trwa wrogość między nimi.",
-              "en": "The promise: the woman’s “offspring” will crush the serpent’s head, and the serpent will strike him in the heel. From this moment the enmity begins.",
-              "sv": "Löftet: kvinnans ”avkomma” ska krossa ormens huvud, och ormen ska hugga honom i hälen. Från denna stund råder fiendskap mellan dem.",
-              "de": "Die Verheißung: Der „Nachkomme“ der Frau wird der Schlange den Kopf zermalmen, und die Schlange wird ihn an der Ferse verwunden. Von nun an herrscht Feindschaft.",
-              "es": "La promesa: la «descendencia» de la mujer aplastará la cabeza de la serpiente, y la serpiente le herirá en el talón. Desde ese momento hay enemistad entre ellos."
+              "pl": "Śmierć nie ma ostatniego słowa. Jeszcze przed wyrokiem na Adama Jehowa zapowiada „potomstwo” kobiety: wąż zrani je w piętę, ale ono zmiażdży mu głowę. Zniszczy więc tego, przez którego przyszła śmierć, i uwolni od niej ludzi.",
+              "en": "Death does not have the last word. Even before sentencing Adam, Jehovah foretells the woman’s “offspring”: the serpent will strike him in the heel, but he will crush its head. He will thus destroy the one through whom death came and free people from it.",
+              "sv": "Döden får inte sista ordet. Redan innan domen över Adam förutsäger Jehova kvinnans ”avkomma”: ormen ska hugga honom i hälen, men han ska krossa ormens huvud. Så ska han förinta den genom vilken döden kom och befria människor från den.",
+              "de": "Der Tod hat nicht das letzte Wort. Noch vor dem Urteil über Adam kündigt Jehova den „Nachkommen“ der Frau an: Die Schlange wird ihn an der Ferse verwunden, aber er wird ihr den Kopf zermalmen. So wird er den vernichten, durch den der Tod kam, und die Menschen davon befreien.",
+              "es": "La muerte no tiene la última palabra. Aun antes de sentenciar a Adán, Jehová anuncia la «descendencia» de la mujer: la serpiente le herirá en el talón, pero él le aplastará la cabeza. Así destruirá al que trajo la muerte y liberará de ella a la gente."
             },
             "refs": [
-              "gen 3:15"
+              "gen 3:15",
+              "heb 2:14, 15"
             ]
           }
         },
